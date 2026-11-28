@@ -1,0 +1,309 @@
+(footprint "J1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Through hole straight socket strip, 1x08, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
+	(tags "Through hole socket strip THT 1x08 2.54mm single row")
+	(property "Reference" "J1"
+		(at 0 -2.77 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9affed3-5a8a-4d1a-acdf-0d21d98d0466")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SuperMini LEFT"
+		(at 0 20.55 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "18a4a55d-b49f-4316-ba4f-60ba37b4c230")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" "${KIPRJMOD}/../datasheets/C27438.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4f472a5b-0e48-43f3-bc69-976713ae630b")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9c001196-ab6a-42c9-b030-f348e7c3bc39")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "FunctionalName" "J1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "501e9fa3-ae61-47d8-b59c-1bdd98de700a")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "MPN" "2.54-1*8P C27438"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "587ad0f1-8dbe-47ee-9178-412be4059abe")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Manufacturer" "BOOMELE"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "82a63d5e-b96e-46d2-954f-2a752e62ba6d")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "LCSC" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3ceed962-8d4b-4d38-b5db-71ebe4d56534")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "AssemblyVariant" "BOTH"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e145b154-7a8c-4ae1-b117-1aed7d2393d7")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "PowerVariant" "BOTH"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9ecd91ba-023c-4be0-a96f-66fc6ef69298")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Evidence" "ASSUMED"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a43340c2-85d3-4a7c-87d7-1e9cf1f1a809")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "BOM Comments" "C27438 candidate; 8.70mm max body; supplied tail <=3.40mm, trim AFTER solder to <=2.60mm from housing base (1mm beyond F). Insertion unmeasured."
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "928394ee-5756-4f96-b9f6-e9e19c759e62")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.455 -1.775)
+		(end 1.455 -1.775)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "98cf6e2a-2a9e-4600-b1e6-6bbf8c91cea6")
+	)
+	(fp_line
+		(start -1.455 19.555)
+		(end -1.455 -1.775)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ef593507-b180-4c0b-8c84-a85a391859e6")
+	)
+	(fp_line
+		(start 1.455 -1.775)
+		(end 1.455 19.555)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "134ab438-c42d-451a-9972-bc5dc977c183")
+	)
+	(fp_line
+		(start 1.455 19.555)
+		(end -1.455 19.555)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "553f9765-3a2f-46c7-9613-d6fc67cd3cc5")
+	)
+	(fp_line
+		(start -1.205 -1.525)
+		(end 1.205 -1.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c5f250a5-6247-4718-bccb-7cf003b9686b")
+	)
+	(fp_line
+		(start -1.205 19.305)
+		(end -1.205 -1.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f802d5f8-592d-4aed-9ba3-1ef8253d99e5")
+	)
+	(fp_line
+		(start 1.205 -1.525)
+		(end 1.205 19.305)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "a2d179df-4d52-429c-b476-14f5b5924c6c")
+	)
+	(fp_line
+		(start 1.205 19.305)
+		(end -1.205 19.305)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "6cacddea-98ad-4ae5-b1d8-7ee344c42d14")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1f5fd48d-9900-4fb1-8f35-e709779d2c83")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d3c4f9ba-6b42-42a3-82d5-ccccb5b8d8a7")
+	)
+	(pad "3" thru_hole circle
+		(at 0 5.08)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "490789c3-2d60-4e02-94bd-0257d502b2f2")
+	)
+	(pad "4" thru_hole circle
+		(at 0 7.62)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ff806e6e-ddc6-4e4c-bb1b-04c20209d5bf")
+	)
+	(pad "5" thru_hole circle
+		(at 0 10.16)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0123b498-5916-443f-b366-a702513b6028")
+	)
+	(pad "6" thru_hole circle
+		(at 0 12.7)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e9fc6a0b-37e8-4686-9e1d-f772d185dfc1")
+	)
+	(pad "7" thru_hole circle
+		(at 0 15.24)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6f6ba710-a4e3-4d42-a4af-eee3ce14f9f9")
+	)
+	(pad "8" thru_hole circle
+		(at 0 17.78)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4b4e5aab-69f8-40d9-8c31-f44b52216e6e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../CAD/components/J1.step"
+		(offset
+			(xyz 0 0 -0.04)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

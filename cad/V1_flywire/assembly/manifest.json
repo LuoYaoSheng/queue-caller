@@ -1,0 +1,2571 @@
+{
+  "version": "V1",
+  "source": "cad/V1_flywire/QueueCaller_V1.FCStd",
+  "source_sha256": "4db774747da120c393581a8ce6a6980817c5c2ae7f01c750de6d0fd0ddacb670",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "status": "V1用户已确认既有按钮组装方式；新图为CAD安装说明，不新增实物验收。",
+  "method": "native BREP tessellation; per-solid real cuts for LED detail; cropped software depth-buffer; no AI",
+  "new_geometry_created": false,
+  "cad_or_3mf_modified": false,
+  "assembly_path_this_run": "NOT_RUN; instructional offsets are not a motion proof",
+  "physical_fit_this_run": "NOT_RUN",
+  "steps": [
+    {
+      "id": "01",
+      "title": "准备主壳与零件",
+      "new": [
+        "SHELL_UPPER"
+      ],
+      "visible": [
+        "SHELL_UPPER"
+      ],
+      "actions": [
+        "断开USB和其他电源。",
+        "面板朝下垫高，让按钮帽能自由露出。",
+        "核对本版壳体、H08帽、Y33及对应固定件。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": false,
+      "depends_on": [],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/01.png",
+      "video_background": "video/01.png",
+      "installation_sha256": "19de65d5114e547150f1dc8671aca096494a547020f3d676d694eb0ca99ba85e",
+      "video_sha256": "b464e94db97b07df210ff3873376f0bfd34faef71dcd076b6272535a74abdd0d",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "02",
+      "title": "从壳内装入左右圆帽",
+      "new": [
+        "LEFT_CAP",
+        "RIGHT_CAP"
+      ],
+      "visible": [
+        "SHELL_UPPER",
+        "LEFT_CAP",
+        "RIGHT_CAP"
+      ],
+      "actions": [
+        "两只H08帽由壳内向面板孔放入。",
+        "防脱法兰留在壳内，左右不混装。",
+        "先检查帽能自由滑动，再装后方零件。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "01"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/02.png",
+      "video_background": "video/02.png",
+      "installation_sha256": "9d71866946514f5e34003f0f99022abf78a40357b6d5c4d6f50c2e40a4740ed7",
+      "video_sha256": "06ffb2572c280abf996c76ca138d59eee091be3d6af8dd62804c327e87578a71",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "03",
+      "title": "套上按钮导向架",
+      "new": [
+        "LEFT_SWITCH_RETAINER",
+        "RIGHT_SWITCH_RETAINER"
+      ],
+      "visible": [
+        "SHELL_UPPER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "LEFT_SWITCH_RETAINER",
+        "RIGHT_SWITCH_RETAINER"
+      ],
+      "actions": [
+        "导向架套在各自圆帽上。",
+        "定位槽与壳柱对齐，导向面贴平。",
+        "不要用螺钉强拉错位件。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "02"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/03.png",
+      "video_background": "video/03.png",
+      "installation_sha256": "573a3c7cc39862017b4db6cad8dada604b7e9e5a5d8be16851bb645b2b04886f",
+      "video_sha256": "101a3d945786f710d368a84f60d041ad43f2410b5a9fc26400ba13ee167194bd",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "04",
+      "title": "壳外预装Y33到底座",
+      "new": [
+        "LEFT_SWITCH_BODY_ASSUMED",
+        "LEFT_SWITCH_PLUNGER_ASSUMED",
+        "LEFT_SWITCH_SEAT",
+        "LEFT_SWITCH_TERMINALS",
+        "RIGHT_SWITCH_BODY_ASSUMED",
+        "RIGHT_SWITCH_PLUNGER_ASSUMED",
+        "RIGHT_SWITCH_SEAT",
+        "RIGHT_SWITCH_TERMINALS"
+      ],
+      "visible": [
+        "LEFT_SWITCH_BODY_ASSUMED",
+        "LEFT_SWITCH_PLUNGER_ASSUMED",
+        "LEFT_SWITCH_SEAT",
+        "LEFT_SWITCH_TERMINALS",
+        "RIGHT_SWITCH_BODY_ASSUMED",
+        "RIGHT_SWITCH_PLUNGER_ASSUMED",
+        "RIGHT_SWITCH_SEAT",
+        "RIGHT_SWITCH_TERMINALS"
+      ],
+      "actions": [
+        "Y33方壳卡入对应底座，捏方壳而非按柱。",
+        "黑色按柱朝圆帽；同侧双脚朝后侧+Y。",
+        "先确认卡稳，再将整个组件装入。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "用户确认此组装方式；真实行程与紧固长度仍待记录。",
+      "mode": "bench",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.8,
+        0.9,
+        0.7
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "局部预装图；开关与引脚沿−Z分离14mm供辨识，不代表真实卡入轨迹。",
+      "arrows": true,
+      "depends_on": [
+        "03"
+      ],
+      "view_offsets": {
+        "LEFT_SWITCH_BODY_ASSUMED": [
+          0,
+          0,
+          -14
+        ],
+        "LEFT_SWITCH_PLUNGER_ASSUMED": [
+          0,
+          0,
+          -14
+        ],
+        "LEFT_SWITCH_TERMINALS": [
+          0,
+          0,
+          -14
+        ],
+        "RIGHT_SWITCH_BODY_ASSUMED": [
+          0,
+          0,
+          -14
+        ],
+        "RIGHT_SWITCH_PLUNGER_ASSUMED": [
+          0,
+          0,
+          -14
+        ],
+        "RIGHT_SWITCH_TERMINALS": [
+          0,
+          0,
+          -14
+        ]
+      },
+      "native_provenance": {
+        "LEFT_SWITCH_BODY_ASSUMED": {
+          "native_object": "LEFT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "LEFT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_SEAT": {
+          "native_object": "LEFT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_TERMINALS": {
+          "native_object": "LEFT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_BODY_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_SEAT": {
+          "native_object": "RIGHT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_TERMINALS": {
+          "native_object": "RIGHT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/04.png",
+      "video_background": "video/04.png",
+      "installation_sha256": "47eb63f78390a82159b6a6884b3a027813b75c3f3c781ba6ef93d995b515b995",
+      "video_sha256": "3313ceabc033ae3df2748f3a4154742296146070b4c186b0ae1300d95724eb1a",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "05",
+      "title": "固定按钮底座并检查回弹",
+      "new": [
+        "LEFT_SWITCH_BODY_ASSUMED",
+        "LEFT_SWITCH_PLUNGER_ASSUMED",
+        "LEFT_SWITCH_SEAT",
+        "LEFT_SWITCH_TERMINALS",
+        "RIGHT_SWITCH_BODY_ASSUMED",
+        "RIGHT_SWITCH_PLUNGER_ASSUMED",
+        "RIGHT_SWITCH_SEAT",
+        "RIGHT_SWITCH_TERMINALS",
+        "SCREW_0_SWITCH",
+        "SCREW_1_SWITCH",
+        "SCREW_2_SWITCH",
+        "SCREW_3_SWITCH"
+      ],
+      "visible": [
+        "SHELL_UPPER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "LEFT_SWITCH_RETAINER",
+        "RIGHT_SWITCH_RETAINER",
+        "LEFT_SWITCH_BODY_ASSUMED",
+        "LEFT_SWITCH_PLUNGER_ASSUMED",
+        "LEFT_SWITCH_SEAT",
+        "LEFT_SWITCH_TERMINALS",
+        "RIGHT_SWITCH_BODY_ASSUMED",
+        "RIGHT_SWITCH_PLUNGER_ASSUMED",
+        "RIGHT_SWITCH_SEAT",
+        "RIGHT_SWITCH_TERMINALS",
+        "SCREW_0_SWITCH",
+        "SCREW_1_SWITCH",
+        "SCREW_2_SWITCH",
+        "SCREW_3_SWITCH"
+      ],
+      "actions": [
+        "把预装组件对准导向架和原壳柱放下。",
+        "先贴平，再交替轻拧每侧两颗螺钉。",
+        "检查静止断开、按下接通、松手回弹及偏按不卡。"
+      ],
+      "fasteners": "原按钮螺钉×4；旧表Ø2×10仅参考",
+      "gate": "头下长度和安全过行程必须按实物核对。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "04"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_BODY_ASSUMED": {
+          "native_object": "LEFT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "LEFT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_SEAT": {
+          "native_object": "LEFT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_TERMINALS": {
+          "native_object": "LEFT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_BODY_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_SEAT": {
+          "native_object": "RIGHT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_TERMINALS": {
+          "native_object": "RIGHT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "SCREW_0_SWITCH": {
+          "native_object": "SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_1_SWITCH": {
+          "native_object": "SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_2_SWITCH": {
+          "native_object": "SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_3_SWITCH": {
+          "native_object": "SCREW_3_SWITCH",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/05.png",
+      "video_background": "video/05.png",
+      "installation_sha256": "65841f879ca078b5c7ddee2d537410c2a350072a58dd1d1182c2e058ab916f2f",
+      "video_sha256": "49b9374a0d62eaae268f58ad851f421be27586c6681eaee16c15910ffbea0ba1",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "06",
+      "title": "安装显示模块",
+      "new": [
+        "DISPLAY_HEADER_ASSUMED",
+        "DISPLAY_SOCKET_ASSUMED",
+        "DISPLAY_WIRE_TURN_ASSUMED",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "DISPLAY_SCREWS_REFERENCE"
+      ],
+      "visible": [
+        "SHELL_UPPER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "LEFT_SWITCH_RETAINER",
+        "RIGHT_SWITCH_RETAINER",
+        "LEFT_SWITCH_BODY_ASSUMED",
+        "LEFT_SWITCH_PLUNGER_ASSUMED",
+        "LEFT_SWITCH_SEAT",
+        "LEFT_SWITCH_TERMINALS",
+        "RIGHT_SWITCH_BODY_ASSUMED",
+        "RIGHT_SWITCH_PLUNGER_ASSUMED",
+        "RIGHT_SWITCH_SEAT",
+        "RIGHT_SWITCH_TERMINALS",
+        "SCREW_0_SWITCH",
+        "SCREW_1_SWITCH",
+        "SCREW_2_SWITCH",
+        "SCREW_3_SWITCH",
+        "DISPLAY_HEADER_ASSUMED",
+        "DISPLAY_SOCKET_ASSUMED",
+        "DISPLAY_WIRE_TURN_ASSUMED",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "DISPLAY_SCREWS_REFERENCE"
+      ],
+      "actions": [
+        "先在壳外接好显示侧面的杜邦母头。",
+        "让显示面朝窗口，四孔与原柱对齐。",
+        "保持接头、出线和右壁之间的余量。"
+      ],
+      "fasteners": "原显示固定螺钉×4；M2×6参考",
+      "gate": "图为机械安装，显示脚序查实物和对应接线记录。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "05"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_BODY_ASSUMED": {
+          "native_object": "LEFT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "LEFT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_SEAT": {
+          "native_object": "LEFT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_TERMINALS": {
+          "native_object": "LEFT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_BODY_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_SEAT": {
+          "native_object": "RIGHT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_TERMINALS": {
+          "native_object": "RIGHT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "SCREW_0_SWITCH": {
+          "native_object": "SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_1_SWITCH": {
+          "native_object": "SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_2_SWITCH": {
+          "native_object": "SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_3_SWITCH": {
+          "native_object": "SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "DISPLAY_HEADER_ASSUMED": {
+          "native_object": "DISPLAY_HEADER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SOCKET_ASSUMED": {
+          "native_object": "DISPLAY_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_WIRE_TURN_ASSUMED": {
+          "native_object": "DISPLAY_WIRE_TURN_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/06.png",
+      "video_background": "video/06.png",
+      "installation_sha256": "c373e609372553def5d732edb6d9ab07044d1f3da1947e0358760f09f69b5a48",
+      "video_sha256": "be74d0d23b4b5252b566a017dd2220d228518b7bfebdb330dc39a28318556e38",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "07",
+      "title": "壳外固定ESP32与压片",
+      "new": [
+        "ESP_ANTENNA_ASSUMED",
+        "ESP_COMPONENTS_ASSUMED",
+        "ESP_GPIO8_LED_ASSUMED",
+        "ESP_MALE_HEADERS",
+        "ESP_PCB",
+        "ESP_SOLDER_TAILS_ASSUMED",
+        "USB_SOCKET_ASSUMED",
+        "ESP_CARRIER",
+        "ESP_EDGE_CLIP_L",
+        "ESP_EDGE_CLIP_R",
+        "SCREW_8_EDGE_CLIP",
+        "SCREW_9_EDGE_CLIP"
+      ],
+      "visible": [
+        "ESP_ANTENNA_ASSUMED",
+        "ESP_COMPONENTS_ASSUMED",
+        "ESP_GPIO8_LED_ASSUMED",
+        "ESP_MALE_HEADERS",
+        "ESP_PCB",
+        "ESP_SOLDER_TAILS_ASSUMED",
+        "USB_SOCKET_ASSUMED",
+        "ESP_CARRIER",
+        "ESP_EDGE_CLIP_L",
+        "ESP_EDGE_CLIP_R",
+        "SCREW_8_EDGE_CLIP",
+        "SCREW_9_EDGE_CLIP"
+      ],
+      "actions": [
+        "ESP32放入绝缘托架，托点不碰芯片或焊点。",
+        "两只压片只压安全板边，不压排针和器件。",
+        "从元件面拧紧压片；完成后再把整组放回壳内。"
+      ],
+      "fasteners": "压片螺钉：名义Ø2×4×2",
+      "gate": "先在壳外锁好压片，壳内背面不便操作。",
+      "mode": "bench",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.3,
+        0.6,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "局部预装图；压片沿−Z、螺钉沿−Z分离展示，非运动仿真。",
+      "arrows": true,
+      "depends_on": [
+        "06"
+      ],
+      "view_offsets": {
+        "ESP_EDGE_CLIP_L": [
+          0,
+          0,
+          -7
+        ],
+        "ESP_EDGE_CLIP_R": [
+          0,
+          0,
+          -7
+        ],
+        "SCREW_8_EDGE_CLIP": [
+          0,
+          0,
+          -13
+        ],
+        "SCREW_9_EDGE_CLIP": [
+          0,
+          0,
+          -13
+        ]
+      },
+      "native_provenance": {
+        "ESP_ANTENNA_ASSUMED": {
+          "native_object": "ESP_ANTENNA_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_COMPONENTS_ASSUMED": {
+          "native_object": "ESP_COMPONENTS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_GPIO8_LED_ASSUMED": {
+          "native_object": "ESP_GPIO8_LED_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_MALE_HEADERS": {
+          "native_object": "ESP_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "ESP_PCB": {
+          "native_object": "ESP_PCB",
+          "solid_indices": "all"
+        },
+        "ESP_SOLDER_TAILS_ASSUMED": {
+          "native_object": "ESP_SOLDER_TAILS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "USB_SOCKET_ASSUMED": {
+          "native_object": "USB_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_CARRIER": {
+          "native_object": "ESP_CARRIER",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_L": {
+          "native_object": "ESP_EDGE_CLIP_L",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_R": {
+          "native_object": "ESP_EDGE_CLIP_R",
+          "solid_indices": "all"
+        },
+        "SCREW_8_EDGE_CLIP": {
+          "native_object": "SCREW_8_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "SCREW_9_EDGE_CLIP": {
+          "native_object": "SCREW_9_EDGE_CLIP",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/07.png",
+      "video_background": "video/07.png",
+      "installation_sha256": "b41cd9f8aa7c0a53b7e5f39489c6818dfc76218383056ede57e1806e5b7bafe5",
+      "video_sha256": "39abbedac45201ee501f5d63b8f52c16799cd761812664cb88a7edb1f22a0137",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "08",
+      "title": "将ESP32托架整组装回",
+      "new": [
+        "ESP_ANTENNA_ASSUMED",
+        "ESP_COMPONENTS_ASSUMED",
+        "ESP_GPIO8_LED_ASSUMED",
+        "ESP_MALE_HEADERS",
+        "ESP_PCB",
+        "ESP_SOLDER_TAILS_ASSUMED",
+        "USB_SOCKET_ASSUMED",
+        "ESP_CARRIER",
+        "ESP_EDGE_CLIP_L",
+        "ESP_EDGE_CLIP_R",
+        "SCREW_8_EDGE_CLIP",
+        "SCREW_9_EDGE_CLIP",
+        "ESP_ALL_SOCKETS_ASSUMED",
+        "SCREW_4_CARRIER",
+        "SCREW_5_CARRIER",
+        "SCREW_6_CARRIER",
+        "SCREW_7_CARRIER"
+      ],
+      "visible": [
+        "SHELL_UPPER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "LEFT_SWITCH_RETAINER",
+        "RIGHT_SWITCH_RETAINER",
+        "LEFT_SWITCH_BODY_ASSUMED",
+        "LEFT_SWITCH_PLUNGER_ASSUMED",
+        "LEFT_SWITCH_SEAT",
+        "LEFT_SWITCH_TERMINALS",
+        "RIGHT_SWITCH_BODY_ASSUMED",
+        "RIGHT_SWITCH_PLUNGER_ASSUMED",
+        "RIGHT_SWITCH_SEAT",
+        "RIGHT_SWITCH_TERMINALS",
+        "SCREW_0_SWITCH",
+        "SCREW_1_SWITCH",
+        "SCREW_2_SWITCH",
+        "SCREW_3_SWITCH",
+        "DISPLAY_HEADER_ASSUMED",
+        "DISPLAY_SOCKET_ASSUMED",
+        "DISPLAY_WIRE_TURN_ASSUMED",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "DISPLAY_SCREWS_REFERENCE",
+        "ESP_ANTENNA_ASSUMED",
+        "ESP_COMPONENTS_ASSUMED",
+        "ESP_GPIO8_LED_ASSUMED",
+        "ESP_MALE_HEADERS",
+        "ESP_PCB",
+        "ESP_SOLDER_TAILS_ASSUMED",
+        "USB_SOCKET_ASSUMED",
+        "ESP_CARRIER",
+        "ESP_EDGE_CLIP_L",
+        "ESP_EDGE_CLIP_R",
+        "SCREW_8_EDGE_CLIP",
+        "SCREW_9_EDGE_CLIP",
+        "ESP_ALL_SOCKETS_ASSUMED",
+        "SCREW_4_CARRIER",
+        "SCREW_5_CARRIER",
+        "SCREW_6_CARRIER",
+        "SCREW_7_CARRIER"
+      ],
+      "actions": [
+        "先插好需要的杜邦母头，再导引软线放入整组。",
+        "旧版板载USB朝原后口，对准四柱后锁托架。",
+        "检查原USB插头可达，接头和线弯不顶壳。"
+      ],
+      "fasteners": "托架螺钉：名义Ø2×6×4",
+      "gate": "杜邦头和软线都要带入实配，不以裸板尺寸判断合盖。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "07"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_BODY_ASSUMED": {
+          "native_object": "LEFT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "LEFT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_SEAT": {
+          "native_object": "LEFT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_TERMINALS": {
+          "native_object": "LEFT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_BODY_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_SEAT": {
+          "native_object": "RIGHT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_TERMINALS": {
+          "native_object": "RIGHT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "SCREW_0_SWITCH": {
+          "native_object": "SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_1_SWITCH": {
+          "native_object": "SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_2_SWITCH": {
+          "native_object": "SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_3_SWITCH": {
+          "native_object": "SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "DISPLAY_HEADER_ASSUMED": {
+          "native_object": "DISPLAY_HEADER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SOCKET_ASSUMED": {
+          "native_object": "DISPLAY_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_WIRE_TURN_ASSUMED": {
+          "native_object": "DISPLAY_WIRE_TURN_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "ESP_ANTENNA_ASSUMED": {
+          "native_object": "ESP_ANTENNA_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_COMPONENTS_ASSUMED": {
+          "native_object": "ESP_COMPONENTS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_GPIO8_LED_ASSUMED": {
+          "native_object": "ESP_GPIO8_LED_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_MALE_HEADERS": {
+          "native_object": "ESP_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "ESP_PCB": {
+          "native_object": "ESP_PCB",
+          "solid_indices": "all"
+        },
+        "ESP_SOLDER_TAILS_ASSUMED": {
+          "native_object": "ESP_SOLDER_TAILS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "USB_SOCKET_ASSUMED": {
+          "native_object": "USB_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_CARRIER": {
+          "native_object": "ESP_CARRIER",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_L": {
+          "native_object": "ESP_EDGE_CLIP_L",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_R": {
+          "native_object": "ESP_EDGE_CLIP_R",
+          "solid_indices": "all"
+        },
+        "SCREW_8_EDGE_CLIP": {
+          "native_object": "SCREW_8_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "SCREW_9_EDGE_CLIP": {
+          "native_object": "SCREW_9_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "ESP_ALL_SOCKETS_ASSUMED": {
+          "native_object": "ESP_ALL_SOCKETS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "SCREW_4_CARRIER": {
+          "native_object": "SCREW_4_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_5_CARRIER": {
+          "native_object": "SCREW_5_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_6_CARRIER": {
+          "native_object": "SCREW_6_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_7_CARRIER": {
+          "native_object": "SCREW_7_CARRIER",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/08.png",
+      "video_background": "video/08.png",
+      "installation_sha256": "67b04b045c8693dc86c61f6247790f82e40baa81c0897e2f1abf101794ef0f04",
+      "video_sha256": "10236d7bd76eb8af2379e524bd88392697f39f28ca43abc1edb98c6893702339",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "09",
+      "title": "先穿压片，再固定LED",
+      "new": [
+        "SCREW_12_STATUS_LED",
+        "SCREW_13_STATUS_LED",
+        "STATUS_LED5_BODY",
+        "STATUS_LED5_LEADS_ASSUMED",
+        "STATUS_LED_RETAINER"
+      ],
+      "visible": [
+        "SHELL_UPPER",
+        "SCREW_12_STATUS_LED",
+        "SCREW_13_STATUS_LED",
+        "STATUS_LED5_BODY",
+        "STATUS_LED5_LEADS_ASSUMED",
+        "STATUS_LED_RETAINER"
+      ],
+      "actions": [
+        "未焊大接头的四根灯脚先穿过后压片。",
+        "灯头朝面板，灯体落入杯座；压片限位灯体凸缘。",
+        "固定后再整形、焊接电阻和逐脚绝缘，不夹裸脚承力。"
+      ],
+      "fasteners": "原LED压片螺钉：名义Ø2×6×2",
+      "gate": "已焊大接头不能强穿压片中心孔。",
+      "mode": "detail",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.45,
+        0.6,
+        -1
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "omission": "只显示局部壳、直脚灯、压片与螺钉；折脚和线束省略。",
+      "arrows": true,
+      "depends_on": [
+        "08"
+      ],
+      "view_offsets": {
+        "STATUS_LED5_BODY": [
+          0,
+          0,
+          12
+        ],
+        "STATUS_LED5_LEADS_ASSUMED": [
+          0,
+          0,
+          12
+        ],
+        "STATUS_LED_RETAINER": [
+          0,
+          0,
+          25
+        ],
+        "SCREW_12_STATUS_LED": [
+          0,
+          0,
+          35
+        ],
+        "SCREW_13_STATUS_LED": [
+          0,
+          0,
+          35
+        ]
+      },
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        },
+        "SCREW_12_STATUS_LED": {
+          "native_object": "SCREW_12_STATUS_LED",
+          "solid_indices": "all"
+        },
+        "SCREW_13_STATUS_LED": {
+          "native_object": "SCREW_13_STATUS_LED",
+          "solid_indices": "all"
+        },
+        "STATUS_LED5_BODY": {
+          "native_object": "STATUS_LED5_BODY",
+          "solid_indices": "all"
+        },
+        "STATUS_LED5_LEADS_ASSUMED": {
+          "native_object": "STATUS_LED5_LEADS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_LED_RETAINER": {
+          "native_object": "STATUS_LED_RETAINER",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/09.png",
+      "video_background": "video/09.png",
+      "installation_sha256": "1b80b9e822ef5af88ca3528452e46682abcea9b9051a84444806f50d6f435bb8",
+      "video_sha256": "a54758a761f13bbbcced77b1bb86e54e9ef8f07eb1f21d0ddae6f741b3693b31",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "10",
+      "title": "安装蜂鸣器与压片",
+      "new": [
+        "BUZZER_BODY",
+        "BUZZER_LEADS",
+        "BUZZER_RETAINER",
+        "SCREW_10_BUZZER",
+        "SCREW_11_BUZZER"
+      ],
+      "visible": [
+        "SHELL_UPPER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "LEFT_SWITCH_RETAINER",
+        "RIGHT_SWITCH_RETAINER",
+        "LEFT_SWITCH_BODY_ASSUMED",
+        "LEFT_SWITCH_PLUNGER_ASSUMED",
+        "LEFT_SWITCH_SEAT",
+        "LEFT_SWITCH_TERMINALS",
+        "RIGHT_SWITCH_BODY_ASSUMED",
+        "RIGHT_SWITCH_PLUNGER_ASSUMED",
+        "RIGHT_SWITCH_SEAT",
+        "RIGHT_SWITCH_TERMINALS",
+        "SCREW_0_SWITCH",
+        "SCREW_1_SWITCH",
+        "SCREW_2_SWITCH",
+        "SCREW_3_SWITCH",
+        "DISPLAY_HEADER_ASSUMED",
+        "DISPLAY_SOCKET_ASSUMED",
+        "DISPLAY_WIRE_TURN_ASSUMED",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "DISPLAY_SCREWS_REFERENCE",
+        "ESP_ANTENNA_ASSUMED",
+        "ESP_COMPONENTS_ASSUMED",
+        "ESP_GPIO8_LED_ASSUMED",
+        "ESP_MALE_HEADERS",
+        "ESP_PCB",
+        "ESP_SOLDER_TAILS_ASSUMED",
+        "USB_SOCKET_ASSUMED",
+        "ESP_CARRIER",
+        "ESP_EDGE_CLIP_L",
+        "ESP_EDGE_CLIP_R",
+        "SCREW_8_EDGE_CLIP",
+        "SCREW_9_EDGE_CLIP",
+        "ESP_ALL_SOCKETS_ASSUMED",
+        "SCREW_4_CARRIER",
+        "SCREW_5_CARRIER",
+        "SCREW_6_CARRIER",
+        "SCREW_7_CARRIER",
+        "SCREW_12_STATUS_LED",
+        "SCREW_13_STATUS_LED",
+        "STATUS_LED5_BODY",
+        "STATUS_LED5_LEADS_ASSUMED",
+        "STATUS_LED_RETAINER",
+        "BUZZER_BODY",
+        "BUZZER_LEADS",
+        "BUZZER_RETAINER",
+        "SCREW_10_BUZZER",
+        "SCREW_11_BUZZER"
+      ],
+      "actions": [
+        "声面朝右侧声孔，先让蜂鸣器在原座内落稳。",
+        "再放上压片，交替轻拧两颗原螺钉。",
+        "按钮先装、蜂鸣器后装；引脚和焊点逐根绝缘。"
+      ],
+      "fasteners": "原蜂鸣器压片螺钉：名义Ø2×6×2",
+      "gate": "蜂鸣器不靠焊点承受夹持或拉线载荷。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "09"
+      ],
+      "view_offsets": {
+        "BUZZER_RETAINER": [
+          0,
+          0,
+          8
+        ],
+        "SCREW_10_BUZZER": [
+          0,
+          0,
+          14
+        ],
+        "SCREW_11_BUZZER": [
+          0,
+          0,
+          14
+        ]
+      },
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_BODY_ASSUMED": {
+          "native_object": "LEFT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "LEFT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_SEAT": {
+          "native_object": "LEFT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_TERMINALS": {
+          "native_object": "LEFT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_BODY_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_SEAT": {
+          "native_object": "RIGHT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_TERMINALS": {
+          "native_object": "RIGHT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "SCREW_0_SWITCH": {
+          "native_object": "SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_1_SWITCH": {
+          "native_object": "SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_2_SWITCH": {
+          "native_object": "SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_3_SWITCH": {
+          "native_object": "SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "DISPLAY_HEADER_ASSUMED": {
+          "native_object": "DISPLAY_HEADER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SOCKET_ASSUMED": {
+          "native_object": "DISPLAY_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_WIRE_TURN_ASSUMED": {
+          "native_object": "DISPLAY_WIRE_TURN_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "ESP_ANTENNA_ASSUMED": {
+          "native_object": "ESP_ANTENNA_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_COMPONENTS_ASSUMED": {
+          "native_object": "ESP_COMPONENTS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_GPIO8_LED_ASSUMED": {
+          "native_object": "ESP_GPIO8_LED_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_MALE_HEADERS": {
+          "native_object": "ESP_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "ESP_PCB": {
+          "native_object": "ESP_PCB",
+          "solid_indices": "all"
+        },
+        "ESP_SOLDER_TAILS_ASSUMED": {
+          "native_object": "ESP_SOLDER_TAILS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "USB_SOCKET_ASSUMED": {
+          "native_object": "USB_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_CARRIER": {
+          "native_object": "ESP_CARRIER",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_L": {
+          "native_object": "ESP_EDGE_CLIP_L",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_R": {
+          "native_object": "ESP_EDGE_CLIP_R",
+          "solid_indices": "all"
+        },
+        "SCREW_8_EDGE_CLIP": {
+          "native_object": "SCREW_8_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "SCREW_9_EDGE_CLIP": {
+          "native_object": "SCREW_9_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "ESP_ALL_SOCKETS_ASSUMED": {
+          "native_object": "ESP_ALL_SOCKETS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "SCREW_4_CARRIER": {
+          "native_object": "SCREW_4_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_5_CARRIER": {
+          "native_object": "SCREW_5_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_6_CARRIER": {
+          "native_object": "SCREW_6_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_7_CARRIER": {
+          "native_object": "SCREW_7_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_12_STATUS_LED": {
+          "native_object": "SCREW_12_STATUS_LED",
+          "solid_indices": "all"
+        },
+        "SCREW_13_STATUS_LED": {
+          "native_object": "SCREW_13_STATUS_LED",
+          "solid_indices": "all"
+        },
+        "STATUS_LED5_BODY": {
+          "native_object": "STATUS_LED5_BODY",
+          "solid_indices": "all"
+        },
+        "STATUS_LED5_LEADS_ASSUMED": {
+          "native_object": "STATUS_LED5_LEADS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_LED_RETAINER": {
+          "native_object": "STATUS_LED_RETAINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_BODY": {
+          "native_object": "BUZZER_BODY",
+          "solid_indices": "all"
+        },
+        "BUZZER_LEADS": {
+          "native_object": "BUZZER_LEADS",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "SCREW_10_BUZZER": {
+          "native_object": "SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "SCREW_11_BUZZER": {
+          "native_object": "SCREW_11_BUZZER",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/10.png",
+      "video_background": "video/10.png",
+      "installation_sha256": "fd22a227226ae662d5f25c0c6adc773a4d295d9b42dcd5e74b0466de6c193da1",
+      "video_sha256": "6b1a3ae61636b2aa27049faf5d4dd62149b0d0eb74ab1ace5bb7a73d70cc5601",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "11",
+      "title": "完成飞线、绝缘与理线",
+      "new": [
+        "DISPLAY_SOCKET_ASSUMED",
+        "DISPLAY_WIRE_TURN_ASSUMED",
+        "ESP_WIRE_TURNS_ASSUMED",
+        "STATUS_RESISTOR_330_B",
+        "STATUS_RESISTOR_330_G",
+        "STATUS_RESISTOR_330_R",
+        "STATUS_RESISTOR_INSULATION_ASSUMED",
+        "STATUS_RESISTOR_LEADS_B",
+        "STATUS_RESISTOR_LEADS_G",
+        "STATUS_RESISTOR_LEADS_R"
+      ],
+      "visible": [
+        "SHELL_UPPER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "LEFT_SWITCH_RETAINER",
+        "RIGHT_SWITCH_RETAINER",
+        "LEFT_SWITCH_BODY_ASSUMED",
+        "LEFT_SWITCH_PLUNGER_ASSUMED",
+        "LEFT_SWITCH_SEAT",
+        "LEFT_SWITCH_TERMINALS",
+        "RIGHT_SWITCH_BODY_ASSUMED",
+        "RIGHT_SWITCH_PLUNGER_ASSUMED",
+        "RIGHT_SWITCH_SEAT",
+        "RIGHT_SWITCH_TERMINALS",
+        "SCREW_0_SWITCH",
+        "SCREW_1_SWITCH",
+        "SCREW_2_SWITCH",
+        "SCREW_3_SWITCH",
+        "DISPLAY_HEADER_ASSUMED",
+        "DISPLAY_SOCKET_ASSUMED",
+        "DISPLAY_WIRE_TURN_ASSUMED",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "DISPLAY_SCREWS_REFERENCE",
+        "ESP_ANTENNA_ASSUMED",
+        "ESP_COMPONENTS_ASSUMED",
+        "ESP_GPIO8_LED_ASSUMED",
+        "ESP_MALE_HEADERS",
+        "ESP_PCB",
+        "ESP_SOLDER_TAILS_ASSUMED",
+        "USB_SOCKET_ASSUMED",
+        "ESP_CARRIER",
+        "ESP_EDGE_CLIP_L",
+        "ESP_EDGE_CLIP_R",
+        "SCREW_8_EDGE_CLIP",
+        "SCREW_9_EDGE_CLIP",
+        "ESP_ALL_SOCKETS_ASSUMED",
+        "SCREW_4_CARRIER",
+        "SCREW_5_CARRIER",
+        "SCREW_6_CARRIER",
+        "SCREW_7_CARRIER",
+        "SCREW_12_STATUS_LED",
+        "SCREW_13_STATUS_LED",
+        "STATUS_LED5_BODY",
+        "STATUS_LED5_LEADS_ASSUMED",
+        "STATUS_LED_RETAINER",
+        "BUZZER_BODY",
+        "BUZZER_LEADS",
+        "BUZZER_RETAINER",
+        "SCREW_10_BUZZER",
+        "SCREW_11_BUZZER",
+        "ESP_WIRE_TURNS_ASSUMED",
+        "STATUS_RESISTOR_330_B",
+        "STATUS_RESISTOR_330_G",
+        "STATUS_RESISTOR_330_R",
+        "STATUS_RESISTOR_INSULATION_ASSUMED",
+        "STATUS_RESISTOR_LEADS_B",
+        "STATUS_RESISTOR_LEADS_G",
+        "STATUS_RESISTOR_LEADS_R"
+      ],
+      "actions": [
+        "按对应接线记录连接按钮、灯、显示和蜂鸣器驱动。",
+        "LED三路电阻独立绝缘；线束固定在绝缘外被处。",
+        "避开帽的运动区、螺钉和底盖定位边。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "V1 CAD仅含局部接头/线弯参考，不是完整逐根接线图。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "未建模的实际飞线不在图中补画；按实物逐路检查。",
+      "arrows": false,
+      "depends_on": [
+        "10"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_BODY_ASSUMED": {
+          "native_object": "LEFT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "LEFT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_SEAT": {
+          "native_object": "LEFT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_TERMINALS": {
+          "native_object": "LEFT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_BODY_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_SEAT": {
+          "native_object": "RIGHT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_TERMINALS": {
+          "native_object": "RIGHT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "SCREW_0_SWITCH": {
+          "native_object": "SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_1_SWITCH": {
+          "native_object": "SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_2_SWITCH": {
+          "native_object": "SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_3_SWITCH": {
+          "native_object": "SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "DISPLAY_HEADER_ASSUMED": {
+          "native_object": "DISPLAY_HEADER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SOCKET_ASSUMED": {
+          "native_object": "DISPLAY_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_WIRE_TURN_ASSUMED": {
+          "native_object": "DISPLAY_WIRE_TURN_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "ESP_ANTENNA_ASSUMED": {
+          "native_object": "ESP_ANTENNA_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_COMPONENTS_ASSUMED": {
+          "native_object": "ESP_COMPONENTS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_GPIO8_LED_ASSUMED": {
+          "native_object": "ESP_GPIO8_LED_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_MALE_HEADERS": {
+          "native_object": "ESP_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "ESP_PCB": {
+          "native_object": "ESP_PCB",
+          "solid_indices": "all"
+        },
+        "ESP_SOLDER_TAILS_ASSUMED": {
+          "native_object": "ESP_SOLDER_TAILS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "USB_SOCKET_ASSUMED": {
+          "native_object": "USB_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_CARRIER": {
+          "native_object": "ESP_CARRIER",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_L": {
+          "native_object": "ESP_EDGE_CLIP_L",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_R": {
+          "native_object": "ESP_EDGE_CLIP_R",
+          "solid_indices": "all"
+        },
+        "SCREW_8_EDGE_CLIP": {
+          "native_object": "SCREW_8_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "SCREW_9_EDGE_CLIP": {
+          "native_object": "SCREW_9_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "ESP_ALL_SOCKETS_ASSUMED": {
+          "native_object": "ESP_ALL_SOCKETS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "SCREW_4_CARRIER": {
+          "native_object": "SCREW_4_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_5_CARRIER": {
+          "native_object": "SCREW_5_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_6_CARRIER": {
+          "native_object": "SCREW_6_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_7_CARRIER": {
+          "native_object": "SCREW_7_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_12_STATUS_LED": {
+          "native_object": "SCREW_12_STATUS_LED",
+          "solid_indices": "all"
+        },
+        "SCREW_13_STATUS_LED": {
+          "native_object": "SCREW_13_STATUS_LED",
+          "solid_indices": "all"
+        },
+        "STATUS_LED5_BODY": {
+          "native_object": "STATUS_LED5_BODY",
+          "solid_indices": "all"
+        },
+        "STATUS_LED5_LEADS_ASSUMED": {
+          "native_object": "STATUS_LED5_LEADS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_LED_RETAINER": {
+          "native_object": "STATUS_LED_RETAINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_BODY": {
+          "native_object": "BUZZER_BODY",
+          "solid_indices": "all"
+        },
+        "BUZZER_LEADS": {
+          "native_object": "BUZZER_LEADS",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "SCREW_10_BUZZER": {
+          "native_object": "SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "SCREW_11_BUZZER": {
+          "native_object": "SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "ESP_WIRE_TURNS_ASSUMED": {
+          "native_object": "ESP_WIRE_TURNS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_330_B": {
+          "native_object": "STATUS_RESISTOR_330_B",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_330_G": {
+          "native_object": "STATUS_RESISTOR_330_G",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_330_R": {
+          "native_object": "STATUS_RESISTOR_330_R",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_INSULATION_ASSUMED": {
+          "native_object": "STATUS_RESISTOR_INSULATION_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_LEADS_B": {
+          "native_object": "STATUS_RESISTOR_LEADS_B",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_LEADS_G": {
+          "native_object": "STATUS_RESISTOR_LEADS_G",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_LEADS_R": {
+          "native_object": "STATUS_RESISTOR_LEADS_R",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/11.png",
+      "video_background": "video/11.png",
+      "installation_sha256": "882df3408624284d2189db173be07e5bdf10f0ed11bf9f9117e736fbb8563f1a",
+      "video_sha256": "90f1f812fdad31aa26d8e36791fb83726320420771ca6cc19af2579239d32e06",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "12",
+      "title": "自然合盖，再锁四角螺钉",
+      "new": [
+        "SHELL_BASE",
+        "BASE_SCREWS_REFERENCE"
+      ],
+      "visible": [
+        "SHELL_UPPER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "LEFT_SWITCH_RETAINER",
+        "RIGHT_SWITCH_RETAINER",
+        "LEFT_SWITCH_BODY_ASSUMED",
+        "LEFT_SWITCH_PLUNGER_ASSUMED",
+        "LEFT_SWITCH_SEAT",
+        "LEFT_SWITCH_TERMINALS",
+        "RIGHT_SWITCH_BODY_ASSUMED",
+        "RIGHT_SWITCH_PLUNGER_ASSUMED",
+        "RIGHT_SWITCH_SEAT",
+        "RIGHT_SWITCH_TERMINALS",
+        "SCREW_0_SWITCH",
+        "SCREW_1_SWITCH",
+        "SCREW_2_SWITCH",
+        "SCREW_3_SWITCH",
+        "DISPLAY_HEADER_ASSUMED",
+        "DISPLAY_SOCKET_ASSUMED",
+        "DISPLAY_WIRE_TURN_ASSUMED",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "DISPLAY_SCREWS_REFERENCE",
+        "ESP_ANTENNA_ASSUMED",
+        "ESP_COMPONENTS_ASSUMED",
+        "ESP_GPIO8_LED_ASSUMED",
+        "ESP_MALE_HEADERS",
+        "ESP_PCB",
+        "ESP_SOLDER_TAILS_ASSUMED",
+        "USB_SOCKET_ASSUMED",
+        "ESP_CARRIER",
+        "ESP_EDGE_CLIP_L",
+        "ESP_EDGE_CLIP_R",
+        "SCREW_8_EDGE_CLIP",
+        "SCREW_9_EDGE_CLIP",
+        "ESP_ALL_SOCKETS_ASSUMED",
+        "SCREW_4_CARRIER",
+        "SCREW_5_CARRIER",
+        "SCREW_6_CARRIER",
+        "SCREW_7_CARRIER",
+        "SCREW_12_STATUS_LED",
+        "SCREW_13_STATUS_LED",
+        "STATUS_LED5_BODY",
+        "STATUS_LED5_LEADS_ASSUMED",
+        "STATUS_LED_RETAINER",
+        "BUZZER_BODY",
+        "BUZZER_LEADS",
+        "BUZZER_RETAINER",
+        "SCREW_10_BUZZER",
+        "SCREW_11_BUZZER",
+        "ESP_WIRE_TURNS_ASSUMED",
+        "STATUS_RESISTOR_330_B",
+        "STATUS_RESISTOR_330_G",
+        "STATUS_RESISTOR_330_R",
+        "STATUS_RESISTOR_INSULATION_ASSUMED",
+        "STATUS_RESISTOR_LEADS_B",
+        "STATUS_RESISTOR_LEADS_G",
+        "STATUS_RESISTOR_LEADS_R",
+        "SHELL_BASE",
+        "BASE_SCREWS_REFERENCE"
+      ],
+      "actions": [
+        "先断电，把接头和多余线长收进安全区。",
+        "底盖应自然落座，不能用螺钉压线强拉。",
+        "确认四角贴合后交替轻拧，复查按钮回弹和USB可达。"
+      ],
+      "fasteners": "原底盖螺钉：Ø2.5×6参考×4",
+      "gate": "本图不新增整机重印或通电验收结论。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        12
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "11"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_BODY_ASSUMED": {
+          "native_object": "LEFT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "LEFT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_SEAT": {
+          "native_object": "LEFT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_TERMINALS": {
+          "native_object": "LEFT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_BODY_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_SEAT": {
+          "native_object": "RIGHT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_TERMINALS": {
+          "native_object": "RIGHT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "SCREW_0_SWITCH": {
+          "native_object": "SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_1_SWITCH": {
+          "native_object": "SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_2_SWITCH": {
+          "native_object": "SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_3_SWITCH": {
+          "native_object": "SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "DISPLAY_HEADER_ASSUMED": {
+          "native_object": "DISPLAY_HEADER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SOCKET_ASSUMED": {
+          "native_object": "DISPLAY_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_WIRE_TURN_ASSUMED": {
+          "native_object": "DISPLAY_WIRE_TURN_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "ESP_ANTENNA_ASSUMED": {
+          "native_object": "ESP_ANTENNA_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_COMPONENTS_ASSUMED": {
+          "native_object": "ESP_COMPONENTS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_GPIO8_LED_ASSUMED": {
+          "native_object": "ESP_GPIO8_LED_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_MALE_HEADERS": {
+          "native_object": "ESP_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "ESP_PCB": {
+          "native_object": "ESP_PCB",
+          "solid_indices": "all"
+        },
+        "ESP_SOLDER_TAILS_ASSUMED": {
+          "native_object": "ESP_SOLDER_TAILS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "USB_SOCKET_ASSUMED": {
+          "native_object": "USB_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_CARRIER": {
+          "native_object": "ESP_CARRIER",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_L": {
+          "native_object": "ESP_EDGE_CLIP_L",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_R": {
+          "native_object": "ESP_EDGE_CLIP_R",
+          "solid_indices": "all"
+        },
+        "SCREW_8_EDGE_CLIP": {
+          "native_object": "SCREW_8_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "SCREW_9_EDGE_CLIP": {
+          "native_object": "SCREW_9_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "ESP_ALL_SOCKETS_ASSUMED": {
+          "native_object": "ESP_ALL_SOCKETS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "SCREW_4_CARRIER": {
+          "native_object": "SCREW_4_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_5_CARRIER": {
+          "native_object": "SCREW_5_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_6_CARRIER": {
+          "native_object": "SCREW_6_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_7_CARRIER": {
+          "native_object": "SCREW_7_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_12_STATUS_LED": {
+          "native_object": "SCREW_12_STATUS_LED",
+          "solid_indices": "all"
+        },
+        "SCREW_13_STATUS_LED": {
+          "native_object": "SCREW_13_STATUS_LED",
+          "solid_indices": "all"
+        },
+        "STATUS_LED5_BODY": {
+          "native_object": "STATUS_LED5_BODY",
+          "solid_indices": "all"
+        },
+        "STATUS_LED5_LEADS_ASSUMED": {
+          "native_object": "STATUS_LED5_LEADS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_LED_RETAINER": {
+          "native_object": "STATUS_LED_RETAINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_BODY": {
+          "native_object": "BUZZER_BODY",
+          "solid_indices": "all"
+        },
+        "BUZZER_LEADS": {
+          "native_object": "BUZZER_LEADS",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "SCREW_10_BUZZER": {
+          "native_object": "SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "SCREW_11_BUZZER": {
+          "native_object": "SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "ESP_WIRE_TURNS_ASSUMED": {
+          "native_object": "ESP_WIRE_TURNS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_330_B": {
+          "native_object": "STATUS_RESISTOR_330_B",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_330_G": {
+          "native_object": "STATUS_RESISTOR_330_G",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_330_R": {
+          "native_object": "STATUS_RESISTOR_330_R",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_INSULATION_ASSUMED": {
+          "native_object": "STATUS_RESISTOR_INSULATION_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_LEADS_B": {
+          "native_object": "STATUS_RESISTOR_LEADS_B",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_LEADS_G": {
+          "native_object": "STATUS_RESISTOR_LEADS_G",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_LEADS_R": {
+          "native_object": "STATUS_RESISTOR_LEADS_R",
+          "solid_indices": "all"
+        },
+        "SHELL_BASE": {
+          "native_object": "SHELL_BASE",
+          "solid_indices": "all"
+        },
+        "BASE_SCREWS_REFERENCE": {
+          "native_object": "BASE_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/12.png",
+      "video_background": "video/12.png",
+      "installation_sha256": "e14691e76272e7fc2780eadf562a53b40f2954f7a80e7dd5f57365f97536aa4a",
+      "video_sha256": "a889474cdadc3615e8626f4e92e57d30eead1d8e106e3766f722ce74dac26d7c",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "13",
+      "title": "完成外观与机械检查",
+      "new": [],
+      "visible": [
+        "SHELL_UPPER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "LEFT_SWITCH_RETAINER",
+        "RIGHT_SWITCH_RETAINER",
+        "LEFT_SWITCH_BODY_ASSUMED",
+        "LEFT_SWITCH_PLUNGER_ASSUMED",
+        "LEFT_SWITCH_SEAT",
+        "LEFT_SWITCH_TERMINALS",
+        "RIGHT_SWITCH_BODY_ASSUMED",
+        "RIGHT_SWITCH_PLUNGER_ASSUMED",
+        "RIGHT_SWITCH_SEAT",
+        "RIGHT_SWITCH_TERMINALS",
+        "SCREW_0_SWITCH",
+        "SCREW_1_SWITCH",
+        "SCREW_2_SWITCH",
+        "SCREW_3_SWITCH",
+        "DISPLAY_HEADER_ASSUMED",
+        "DISPLAY_SOCKET_ASSUMED",
+        "DISPLAY_WIRE_TURN_ASSUMED",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "DISPLAY_SCREWS_REFERENCE",
+        "ESP_ANTENNA_ASSUMED",
+        "ESP_COMPONENTS_ASSUMED",
+        "ESP_GPIO8_LED_ASSUMED",
+        "ESP_MALE_HEADERS",
+        "ESP_PCB",
+        "ESP_SOLDER_TAILS_ASSUMED",
+        "USB_SOCKET_ASSUMED",
+        "ESP_CARRIER",
+        "ESP_EDGE_CLIP_L",
+        "ESP_EDGE_CLIP_R",
+        "SCREW_8_EDGE_CLIP",
+        "SCREW_9_EDGE_CLIP",
+        "ESP_ALL_SOCKETS_ASSUMED",
+        "SCREW_4_CARRIER",
+        "SCREW_5_CARRIER",
+        "SCREW_6_CARRIER",
+        "SCREW_7_CARRIER",
+        "SCREW_12_STATUS_LED",
+        "SCREW_13_STATUS_LED",
+        "STATUS_LED5_BODY",
+        "STATUS_LED5_LEADS_ASSUMED",
+        "STATUS_LED_RETAINER",
+        "BUZZER_BODY",
+        "BUZZER_LEADS",
+        "BUZZER_RETAINER",
+        "SCREW_10_BUZZER",
+        "SCREW_11_BUZZER",
+        "ESP_WIRE_TURNS_ASSUMED",
+        "STATUS_RESISTOR_330_B",
+        "STATUS_RESISTOR_330_G",
+        "STATUS_RESISTOR_330_R",
+        "STATUS_RESISTOR_INSULATION_ASSUMED",
+        "STATUS_RESISTOR_LEADS_B",
+        "STATUS_RESISTOR_LEADS_G",
+        "STATUS_RESISTOR_LEADS_R",
+        "SHELL_BASE",
+        "BASE_SCREWS_REFERENCE"
+      ],
+      "actions": [
+        "轻按左右按钮，确认自由回弹和偏按不卡。",
+        "检查显示窗、灯窗和声孔没有被遮住。",
+        "核线与绝缘合格后，再按对应流程做电气测试。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "",
+      "mode": "final",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.6,
+        -0.9,
+        0.45
+      ],
+      "up": [
+        0,
+        0,
+        -1
+      ],
+      "omission": "",
+      "arrows": false,
+      "depends_on": [
+        "12"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_UPPER": {
+          "native_object": "SHELL_UPPER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_BODY_ASSUMED": {
+          "native_object": "LEFT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "LEFT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_SEAT": {
+          "native_object": "LEFT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_TERMINALS": {
+          "native_object": "LEFT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_BODY_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_BODY_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_PLUNGER_ASSUMED": {
+          "native_object": "RIGHT_SWITCH_PLUNGER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_SEAT": {
+          "native_object": "RIGHT_SWITCH_SEAT",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_TERMINALS": {
+          "native_object": "RIGHT_SWITCH_TERMINALS",
+          "solid_indices": "all"
+        },
+        "SCREW_0_SWITCH": {
+          "native_object": "SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_1_SWITCH": {
+          "native_object": "SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_2_SWITCH": {
+          "native_object": "SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "SCREW_3_SWITCH": {
+          "native_object": "SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "DISPLAY_HEADER_ASSUMED": {
+          "native_object": "DISPLAY_HEADER_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SOCKET_ASSUMED": {
+          "native_object": "DISPLAY_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_WIRE_TURN_ASSUMED": {
+          "native_object": "DISPLAY_WIRE_TURN_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "ESP_ANTENNA_ASSUMED": {
+          "native_object": "ESP_ANTENNA_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_COMPONENTS_ASSUMED": {
+          "native_object": "ESP_COMPONENTS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_GPIO8_LED_ASSUMED": {
+          "native_object": "ESP_GPIO8_LED_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_MALE_HEADERS": {
+          "native_object": "ESP_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "ESP_PCB": {
+          "native_object": "ESP_PCB",
+          "solid_indices": "all"
+        },
+        "ESP_SOLDER_TAILS_ASSUMED": {
+          "native_object": "ESP_SOLDER_TAILS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "USB_SOCKET_ASSUMED": {
+          "native_object": "USB_SOCKET_ASSUMED",
+          "solid_indices": "all"
+        },
+        "ESP_CARRIER": {
+          "native_object": "ESP_CARRIER",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_L": {
+          "native_object": "ESP_EDGE_CLIP_L",
+          "solid_indices": "all"
+        },
+        "ESP_EDGE_CLIP_R": {
+          "native_object": "ESP_EDGE_CLIP_R",
+          "solid_indices": "all"
+        },
+        "SCREW_8_EDGE_CLIP": {
+          "native_object": "SCREW_8_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "SCREW_9_EDGE_CLIP": {
+          "native_object": "SCREW_9_EDGE_CLIP",
+          "solid_indices": "all"
+        },
+        "ESP_ALL_SOCKETS_ASSUMED": {
+          "native_object": "ESP_ALL_SOCKETS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "SCREW_4_CARRIER": {
+          "native_object": "SCREW_4_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_5_CARRIER": {
+          "native_object": "SCREW_5_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_6_CARRIER": {
+          "native_object": "SCREW_6_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_7_CARRIER": {
+          "native_object": "SCREW_7_CARRIER",
+          "solid_indices": "all"
+        },
+        "SCREW_12_STATUS_LED": {
+          "native_object": "SCREW_12_STATUS_LED",
+          "solid_indices": "all"
+        },
+        "SCREW_13_STATUS_LED": {
+          "native_object": "SCREW_13_STATUS_LED",
+          "solid_indices": "all"
+        },
+        "STATUS_LED5_BODY": {
+          "native_object": "STATUS_LED5_BODY",
+          "solid_indices": "all"
+        },
+        "STATUS_LED5_LEADS_ASSUMED": {
+          "native_object": "STATUS_LED5_LEADS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_LED_RETAINER": {
+          "native_object": "STATUS_LED_RETAINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_BODY": {
+          "native_object": "BUZZER_BODY",
+          "solid_indices": "all"
+        },
+        "BUZZER_LEADS": {
+          "native_object": "BUZZER_LEADS",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "SCREW_10_BUZZER": {
+          "native_object": "SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "SCREW_11_BUZZER": {
+          "native_object": "SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "ESP_WIRE_TURNS_ASSUMED": {
+          "native_object": "ESP_WIRE_TURNS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_330_B": {
+          "native_object": "STATUS_RESISTOR_330_B",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_330_G": {
+          "native_object": "STATUS_RESISTOR_330_G",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_330_R": {
+          "native_object": "STATUS_RESISTOR_330_R",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_INSULATION_ASSUMED": {
+          "native_object": "STATUS_RESISTOR_INSULATION_ASSUMED",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_LEADS_B": {
+          "native_object": "STATUS_RESISTOR_LEADS_B",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_LEADS_G": {
+          "native_object": "STATUS_RESISTOR_LEADS_G",
+          "solid_indices": "all"
+        },
+        "STATUS_RESISTOR_LEADS_R": {
+          "native_object": "STATUS_RESISTOR_LEADS_R",
+          "solid_indices": "all"
+        },
+        "SHELL_BASE": {
+          "native_object": "SHELL_BASE",
+          "solid_indices": "all"
+        },
+        "BASE_SCREWS_REFERENCE": {
+          "native_object": "BASE_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/13.png",
+      "video_background": "video/13.png",
+      "installation_sha256": "9c964e14f2ae0a71a9783482787dbe00e040022c8bbae82560526f46f658de33",
+      "video_sha256": "ddfb310ed7c30c417c850a98fb5de72b95a05bb77f979616e8838e74aff453bd",
+      "duration_seconds_suggestion": 7
+    }
+  ],
+  "overview_sha256": "5ac2c4eafc485480f04c4330a04b1dbde7f17473e9a28edd4d039ba0cb7f6c4d"
+}

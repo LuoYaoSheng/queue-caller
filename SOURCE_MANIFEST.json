@@ -1,0 +1,1013 @@
+{
+  "project": "QueueCaller offline/basic open source",
+  "date": "2026-11-28",
+  "native_sources": [
+    {
+      "file": "cad/V1_flywire/QueueCaller_V1.FCStd",
+      "sha256": "4db774747da120c393581a8ce6a6980817c5c2ae7f01c750de6d0fd0ddacb670"
+    },
+    {
+      "file": "cad/V2_flywire/QueueCaller_V2.FCStd",
+      "sha256": "a9c550a6ecd11f316841908cd2b608e3c04e1414d7721afa95787f65dda47489"
+    },
+    {
+      "file": "cad/V3_pcb/CAD/QueueCaller_V3.FCStd",
+      "sha256": "824ed2512856856eadc48d293488b288c97a64ed469e422972d758599aba66cd"
+    }
+  ],
+  "files": [
+    {
+      "file": ".gitignore",
+      "sha256": "6aa0241bee9a1842baf56dc747f354cad82749b6351bc784e2f84288ab7df4c7",
+      "bytes": 76
+    },
+    {
+      "file": "CONTRIBUTING.md",
+      "sha256": "8e07c3430272c208cb549b25a6f34c2f5f2fbb20aaa3d3e0fdb10196eb52693b",
+      "bytes": 780
+    },
+    {
+      "file": "CURRENT_DESIGN.md",
+      "sha256": "7daefb158b45448308ca345c9cb6ca2238b3ee9353b69cc4f6bf0a7efd09c341",
+      "bytes": 4068
+    },
+    {
+      "file": "LICENSE",
+      "sha256": "d37d232e44b2da1648aeab09b4af9fe6d8d79704aeebd9dd7624d51b8be65421",
+      "bytes": 2244
+    },
+    {
+      "file": "LICENSES/CC-BY-4.0.txt",
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+      "bytes": 17023
+    },
+    {
+      "file": "LICENSES/CC-BY-SA-4.0.txt",
+      "sha256": "cde7883b9050a1104f4ac19a1572aafd6e5d7323b68351aaf51fbf4beba54966",
+      "bytes": 18375
+    },
+    {
+      "file": "LICENSES/CERN-OHL-P-2.0.txt",
+      "sha256": "eeecc593866fa1c3b80189c7e3dc0ceb77740557fa92f81771f891cc54c579cb",
+      "bytes": 8855
+    },
+    {
+      "file": "LICENSES/KiCad-library-exception.txt",
+      "sha256": "f4d75c542750657a6fa96a3e686effb6908ab215b98b31e05b893768a8a29f37",
+      "bytes": 450
+    },
+    {
+      "file": "LICENSES/MIT.txt",
+      "sha256": "5f7864dc3c39aaf73efafff4f789c29c354c72a596e2333452fc218e4e6940a7",
+      "bytes": 1080
+    },
+    {
+      "file": "README.md",
+      "sha256": "fc38c637d16f51220e4cd5c332db7889a6265faf2110f39539747547ab64f0eb",
+      "bytes": 2997
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.md",
+      "sha256": "8eaf9ef8a84762047c74c8c687f156f0da0ec178c420106f1ee510c5b96b2ba4",
+      "bytes": 1382
+    },
+    {
+      "file": "cad/V1_flywire/BOM.csv",
+      "sha256": "8f5a377404d47bb36c68688ebaeb7548563bc1116bc84fec959acf80f12d3a1d",
+      "bytes": 2233
+    },
+    {
+      "file": "cad/V1_flywire/QueueCaller_V1.FCStd",
+      "sha256": "4db774747da120c393581a8ce6a6980817c5c2ae7f01c750de6d0fd0ddacb670",
+      "bytes": 301965
+    },
+    {
+      "file": "cad/V1_flywire/README.md",
+      "sha256": "ae5b7f5dbc7894828fb617648dd92f345cf80322a8dcadff3855391a1f4469e8",
+      "bytes": 676
+    },
+    {
+      "file": "cad/V1_flywire/assembly/README.md",
+      "sha256": "55684d0fbcb0e821825f8d83d9ca281244b3400836325626c289bc82743fc3bd",
+      "bytes": 5653
+    },
+    {
+      "file": "cad/V1_flywire/assembly/manifest.json",
+      "sha256": "20ecce35486a9e516b6f595fc31bc9c65daa4991e013c42cb40e8a95e7e46f07",
+      "bytes": 75827
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/01.png",
+      "sha256": "19de65d5114e547150f1dc8671aca096494a547020f3d676d694eb0ca99ba85e",
+      "bytes": 132643
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/02.png",
+      "sha256": "9d71866946514f5e34003f0f99022abf78a40357b6d5c4d6f50c2e40a4740ed7",
+      "bytes": 135970
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/03.png",
+      "sha256": "573a3c7cc39862017b4db6cad8dada604b7e9e5a5d8be16851bb645b2b04886f",
+      "bytes": 131417
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/04.png",
+      "sha256": "47eb63f78390a82159b6a6884b3a027813b75c3f3c781ba6ef93d995b515b995",
+      "bytes": 166407
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/05.png",
+      "sha256": "65841f879ca078b5c7ddee2d537410c2a350072a58dd1d1182c2e058ab916f2f",
+      "bytes": 168288
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/06.png",
+      "sha256": "c373e609372553def5d732edb6d9ab07044d1f3da1947e0358760f09f69b5a48",
+      "bytes": 153903
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/07.png",
+      "sha256": "b41cd9f8aa7c0a53b7e5f39489c6818dfc76218383056ede57e1806e5b7bafe5",
+      "bytes": 167769
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/08.png",
+      "sha256": "67b04b045c8693dc86c61f6247790f82e40baa81c0897e2f1abf101794ef0f04",
+      "bytes": 170725
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/09.png",
+      "sha256": "1b80b9e822ef5af88ca3528452e46682abcea9b9051a84444806f50d6f435bb8",
+      "bytes": 160133
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/10.png",
+      "sha256": "fd22a227226ae662d5f25c0c6adc773a4d295d9b42dcd5e74b0466de6c193da1",
+      "bytes": 162372
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/11.png",
+      "sha256": "882df3408624284d2189db173be07e5bdf10f0ed11bf9f9117e736fbb8563f1a",
+      "bytes": 181077
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/12.png",
+      "sha256": "e14691e76272e7fc2780eadf562a53b40f2954f7a80e7dd5f57365f97536aa4a",
+      "bytes": 145564
+    },
+    {
+      "file": "cad/V1_flywire/assembly/steps/13.png",
+      "sha256": "9c964e14f2ae0a71a9783482787dbe00e040022c8bbae82560526f46f658de33",
+      "bytes": 116769
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/01.png",
+      "sha256": "b464e94db97b07df210ff3873376f0bfd34faef71dcd076b6272535a74abdd0d",
+      "bytes": 46057
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/02.png",
+      "sha256": "06ffb2572c280abf996c76ca138d59eee091be3d6af8dd62804c327e87578a71",
+      "bytes": 47871
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/03.png",
+      "sha256": "101a3d945786f710d368a84f60d041ad43f2410b5a9fc26400ba13ee167194bd",
+      "bytes": 49545
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/04.png",
+      "sha256": "3313ceabc033ae3df2748f3a4154742296146070b4c186b0ae1300d95724eb1a",
+      "bytes": 31329
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/05.png",
+      "sha256": "49b9374a0d62eaae268f58ad851f421be27586c6681eaee16c15910ffbea0ba1",
+      "bytes": 46518
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/06.png",
+      "sha256": "be74d0d23b4b5252b566a017dd2220d228518b7bfebdb330dc39a28318556e38",
+      "bytes": 43274
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/07.png",
+      "sha256": "39abbedac45201ee501f5d63b8f52c16799cd761812664cb88a7edb1f22a0137",
+      "bytes": 32268
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/08.png",
+      "sha256": "10236d7bd76eb8af2379e524bd88392697f39f28ca43abc1edb98c6893702339",
+      "bytes": 47183
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/09.png",
+      "sha256": "a54758a761f13bbbcced77b1bb86e54e9ef8f07eb1f21d0ddae6f741b3693b31",
+      "bytes": 21758
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/10.png",
+      "sha256": "6b1a3ae61636b2aa27049faf5d4dd62149b0d0eb74ab1ace5bb7a73d70cc5601",
+      "bytes": 46047
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/11.png",
+      "sha256": "90f1f812fdad31aa26d8e36791fb83726320420771ca6cc19af2579239d32e06",
+      "bytes": 45138
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/12.png",
+      "sha256": "a889474cdadc3615e8626f4e92e57d30eead1d8e106e3766f722ce74dac26d7c",
+      "bytes": 21635
+    },
+    {
+      "file": "cad/V1_flywire/assembly/video/13.png",
+      "sha256": "ddfb310ed7c30c417c850a98fb5de72b95a05bb77f979616e8838e74aff453bd",
+      "bytes": 16104
+    },
+    {
+      "file": "cad/V1_flywire/assembly/总览.png",
+      "sha256": "5ac2c4eafc485480f04c4330a04b1dbde7f17473e9a28edd4d039ba0cb7f6c4d",
+      "bytes": 502621
+    },
+    {
+      "file": "cad/V1_flywire/assembly/镜头清单.csv",
+      "sha256": "41e4c98e5a0b822e7a9bd99a24204325fd2378198f7722dba0b94e5ea5a45392",
+      "bytes": 5389
+    },
+    {
+      "file": "cad/V2_flywire/QueueCaller_V2.FCStd",
+      "sha256": "a9c550a6ecd11f316841908cd2b608e3c04e1414d7721afa95787f65dda47489",
+      "bytes": 670515
+    },
+    {
+      "file": "cad/V2_flywire/README.md",
+      "sha256": "0e1ff4eef5bfc7ddaeb83ecdcced17c333b8047d717ee617f2bc0371f41e03e1",
+      "bytes": 707
+    },
+    {
+      "file": "cad/V2_flywire/assembly/README.md",
+      "sha256": "444fdd5535018a6244bc4b4f380c6c17b2b40fda339dfa13738ae4a6bc834356",
+      "bytes": 7089
+    },
+    {
+      "file": "cad/V2_flywire/assembly/manifest.json",
+      "sha256": "d9075655d863338cb9d7f024d49685baba32e5147679a350b5525e780a8128d0",
+      "bytes": 118111
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/01.png",
+      "sha256": "a1468ade434fb0e715b857906f944464bd7cbea3d85b18a64b08ed9186c41479",
+      "bytes": 137729
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/02.png",
+      "sha256": "536cd671b736c3cd1df05e4fc9200ec1e534607497b92a71c3f33f71479dcce0",
+      "bytes": 140276
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/03.png",
+      "sha256": "0eef189fa4790a8b678b8a04b8ea0f2aacc44c3aca1449f927be356191eb86cd",
+      "bytes": 136887
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/04.png",
+      "sha256": "3432181fedd029ec0acda3da74aa31303895b3a7eed8a944b5b36899c16dcd12",
+      "bytes": 167119
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/05.png",
+      "sha256": "678a3a6ff1c316cd4e5d8bf6ce67483d56c1348163014db5925abfdfe39c0d12",
+      "bytes": 173299
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/06.png",
+      "sha256": "bf9ba514b2498a6816f362ac466a1e5dcaecf7783bfa96a2ca9c7dba7fe847ec",
+      "bytes": 158865
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/07.png",
+      "sha256": "0fef92fda98610eba9b7891adbfc2ddc70a150e08c81b38cce36bb101885b2e9",
+      "bytes": 176305
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/08.png",
+      "sha256": "81d664404f4f77c1436932d03f7fdc0ccf386273e399b676e06c241c15945aa3",
+      "bytes": 179796
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/09.png",
+      "sha256": "692120e7f6912efe7f472041269ee2217824d79caebada0c8efd759448b65ed3",
+      "bytes": 162888
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/10.png",
+      "sha256": "c981eaa0cb35c0a880ab6957e033bf65760f5d62b905e9405cfe1957340f2d03",
+      "bytes": 168876
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/11.png",
+      "sha256": "63e249e09f2b020de588e5ff14838deba394423d27134423be83c874e62403e5",
+      "bytes": 179362
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/12.png",
+      "sha256": "d0ad7d6864df971a3423ff627aa126ff7d238ac864c450ed39381afbc96255df",
+      "bytes": 166090
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/13.png",
+      "sha256": "9f884c335fea5be44f03b04ed0bd1194e02cacff90edab3a12618462ef5ccf5a",
+      "bytes": 185314
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/14.png",
+      "sha256": "a6d6c3df3d408663ee0afe799683d1d0a6364c19edc4f716bf2ced19831cb864",
+      "bytes": 241122
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/15.png",
+      "sha256": "9ccdce44019e7fa9e9a6aaec0b7043f968801ad79c92430185f64f20b6e9bf99",
+      "bytes": 151736
+    },
+    {
+      "file": "cad/V2_flywire/assembly/steps/16.png",
+      "sha256": "41bc832567212315bfb7c61dd194b296f78d15c7f9a32781fc54030fc1cf1dad",
+      "bytes": 119061
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/01.png",
+      "sha256": "bf12aec489bfa567b41fb414ed66fc07f867f4604d5b1de20b75515a7b2e1299",
+      "bytes": 48316
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/02.png",
+      "sha256": "ef81a81fe226124e1c034e238c08883c0e9edc153651d1335d7c9312f675d10a",
+      "bytes": 50144
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/03.png",
+      "sha256": "292304e924ddb5c7ada64165d34e9d0f766251976b5dc92262cc978142f61d42",
+      "bytes": 51816
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/04.png",
+      "sha256": "13b3768e93d84ea02a9dea1491abcb7aa1d361baf1588077ce2f490e32800668",
+      "bytes": 31329
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/05.png",
+      "sha256": "22f63759d28d52152e2dc1e17841b88baa3af0017d915fb2295795820581f8ea",
+      "bytes": 48827
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/06.png",
+      "sha256": "e3d69ad46b43f5cd8dcdb3d79f80d0377d7b0d55a58ab10896ab0320c45fbea2",
+      "bytes": 46463
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/07.png",
+      "sha256": "4e1870f838539b8360bade2ce8a10a20926af4b217c0a606c271fc4b6c2283cb",
+      "bytes": 35275
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/08.png",
+      "sha256": "e7f6a75a9a782bfe278684a8409dca8867827306b3f83afab18d08d63d64a950",
+      "bytes": 50896
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/09.png",
+      "sha256": "135eddb2575382c449fecbb504d4af097f6d1f02510d82bc7a4d8a73d57bf5c0",
+      "bytes": 21847
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/10.png",
+      "sha256": "8c182659a582a1205d06b07c51aba9440b3f8b7ccce89ad38bf8a8912e04d742",
+      "bytes": 50224
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/11.png",
+      "sha256": "e0764250ff5e43e1e71a2fac2fedba40df7065e7a713b76ba4878640b4f77dfe",
+      "bytes": 49493
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/12.png",
+      "sha256": "9b87e0aaefe899ef568ed6960bfe22a4ae851c309ba8f6ea831c389a128bbda2",
+      "bytes": 21775
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/13.png",
+      "sha256": "375ec1d050d27795b867ef36e1ceea8979931270c634448ac49f1eb664f8d352",
+      "bytes": 56121
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/14.png",
+      "sha256": "f90a87856023cb27dc4d786cf7d6585f950864a112ce251c8531f2bd4cc08aa6",
+      "bytes": 103478
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/15.png",
+      "sha256": "fd0c34c61986cb5c52877e1b52285cec92892729661e6652a1548b3bb96ff25a",
+      "bytes": 23425
+    },
+    {
+      "file": "cad/V2_flywire/assembly/video/16.png",
+      "sha256": "8c4d48b3dc4af01d9e8c330fa75ef2bd1cc225bee880979d8d6f24a58fd872ec",
+      "bytes": 15755
+    },
+    {
+      "file": "cad/V2_flywire/assembly/总览.png",
+      "sha256": "4d8e2c19b577edabc13d7dc0875d51632e9eb44de0fe1fba4d4452f33d7874f0",
+      "bytes": 648264
+    },
+    {
+      "file": "cad/V2_flywire/assembly/镜头清单.csv",
+      "sha256": "056622f4e217e0054465f786ed1d9aadfbe1054fd2b19ff650187c21189d6f40",
+      "bytes": 6811
+    },
+    {
+      "file": "cad/V2_flywire/parameters.json",
+      "sha256": "b37e4e8a74b7275747ee79bcddcfd634e68f0a7e3b2d41dbeb264c6c05a0ac0f",
+      "bytes": 4338
+    },
+    {
+      "file": "cad/V3_pcb/BOM.csv",
+      "sha256": "8d9d6df894634e1d81418ac698cbe165abcdf4e81cea99fe83376c8293334ec4",
+      "bytes": 8617
+    },
+    {
+      "file": "cad/V3_pcb/CAD/QueueCaller_V3.FCStd",
+      "sha256": "824ed2512856856eadc48d293488b288c97a64ed469e422972d758599aba66cd",
+      "bytes": 535738
+    },
+    {
+      "file": "cad/V3_pcb/FLYWIRE_TRANSFER_REVIEW.md",
+      "sha256": "61e9d1b2cafcb2f1fbf930afc05b59835176c95ac7f3c535a4af1cace7cc0503",
+      "bytes": 5791
+    },
+    {
+      "file": "cad/V3_pcb/MEASUREMENTS_REQUIRED.md",
+      "sha256": "0febd1a85285311d010d9179191bbbbcf433f7364cb55a606cf6e6b5ac6ebc65",
+      "bytes": 5087
+    },
+    {
+      "file": "cad/V3_pcb/README.md",
+      "sha256": "965c1aa661d5c2c8529d1606737d4f5493a32d8771c882dd56becec0f8c3aa5e",
+      "bytes": 819
+    },
+    {
+      "file": "cad/V3_pcb/assembly/README.md",
+      "sha256": "eeca197270ae54e7910391bd105f7e324d691780493e8a26b5838616b6f0692f",
+      "bytes": 7704
+    },
+    {
+      "file": "cad/V3_pcb/assembly/manifest.json",
+      "sha256": "b6dd207ffe094eead7efb9e6960063e9cba10018ddc75c199e34210b49b2b276",
+      "bytes": 137012
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/01.png",
+      "sha256": "090727ac9021255b8e4df6ae1fe1c27da3e0e760f8219cd124115447fe0e5d47",
+      "bytes": 168582
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/02.png",
+      "sha256": "0f0e835a9d66bb9d4143489ca627ebb8e9b04ba5fa16aa765f773651731bfcfc",
+      "bytes": 137320
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/03.png",
+      "sha256": "91ce71df4e4d89437e2a008f3ea760a2970353589608e9ce05d7014d7d4764cf",
+      "bytes": 168812
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/04.png",
+      "sha256": "880421eb0b0038bcfdbefcc4dd0e40e8275b4b8805d4371c64bbfc2a092dde10",
+      "bytes": 175895
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/05.png",
+      "sha256": "fcf82227a01cdf7947a84eb0f07755b0e85f6f89a5250f3e9afac857f6070fbe",
+      "bytes": 170583
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/06.png",
+      "sha256": "bbfff1a587e1ab8c223e7282e291f26d22fcf10e239507b636719ff9a21de313",
+      "bytes": 158546
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/07.png",
+      "sha256": "f4b48a037a981365bbce7c2bcd0461d755492736aff88fbc2abb621edc5e173d",
+      "bytes": 158650
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/08.png",
+      "sha256": "253e95cab9fdaecfdf3259f9073275b184b98aca9ac077ed2dceedd88eac8a19",
+      "bytes": 166575
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/09.png",
+      "sha256": "70d0331f9a0f4ceeef15c81267515fd444cd0038175c46f8e69cd1e3b623390e",
+      "bytes": 157311
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/10.png",
+      "sha256": "a62c1a669c62a886d446feebe6b2d0e35ed6209c3de57f46c6d16c8350106fcb",
+      "bytes": 194282
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/11.png",
+      "sha256": "90c2abc815289ac9f385ab20385ef04eba9c4bd0e3bdf483f6ebc47519a20043",
+      "bytes": 176730
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/12.png",
+      "sha256": "54dc531ced1fd1698ff352352c405436a2156d9ad3f97a410c1416e5eb71252d",
+      "bytes": 158295
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/13.png",
+      "sha256": "94fd00044060a216f7f62550a7a5aec0241da5d8b139e9fdd3d0853d6001f094",
+      "bytes": 182172
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/14.png",
+      "sha256": "8edaaed2f5e12b0f64f84817078a89d8f4c8557ba9a57c2ff8b8f950aa4792f9",
+      "bytes": 191524
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/15.png",
+      "sha256": "c166afce04a3bd12967c074b747f82edc7bdef36e700bc9847fdc5fc7fe4b4ea",
+      "bytes": 178488
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/16.png",
+      "sha256": "c04b2d67e6eeed27dfffaed1bf3bd16a4b1f339ca73e6c82b020d15638da657b",
+      "bytes": 145382
+    },
+    {
+      "file": "cad/V3_pcb/assembly/steps/17.png",
+      "sha256": "fefffe9409acda461d26052907c5434c0f088129330e0f5339090ad0e23f5bd3",
+      "bytes": 151970
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/01.png",
+      "sha256": "3941fbab4e3fa2183c1011a0996da40eb5d51d056066d8f423fde3cf09c6e399",
+      "bytes": 51869
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/02.png",
+      "sha256": "ea07e06632cc7df0d1e65c4ad99dde5cc4f7346d0b539df50bc11c911aea7760",
+      "bytes": 54073
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/03.png",
+      "sha256": "6950f45c9bd7512aab6a128c6e33821697434df18393a385e6a12b5faecad27d",
+      "bytes": 55382
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/04.png",
+      "sha256": "bcbd58463d837fb94c8aa779d3c98f9565dc03e20de74514478f33fa59274274",
+      "bytes": 54787
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/05.png",
+      "sha256": "18be34111b8a201e91a05ec689dd0e5a44ebc24eec9f0db48e0021d91ea332d9",
+      "bytes": 40146
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/06.png",
+      "sha256": "e4858814e94a296fdff3186c88e60fb58c4ea6b2ba32f752a0b165a0d65ad846",
+      "bytes": 40513
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/07.png",
+      "sha256": "20163b94ef9aa3fcafa740f9c6393f96fcadfc6e3c967a0243b57e6e8a3aa225",
+      "bytes": 16716
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/08.png",
+      "sha256": "9937376185b121284bfc567ddbb455394fe5cd822780b6db5b2d103600c5248c",
+      "bytes": 41468
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/09.png",
+      "sha256": "973105990c04b8ba092015aff907757bbc8c63f88a70500e23b804ebbfd9804b",
+      "bytes": 41256
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/10.png",
+      "sha256": "9d3ca82d05cdbfe00705e41200a9512761d5e607858436470a54bee565795086",
+      "bytes": 47023
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/11.png",
+      "sha256": "bf4bbfc656dcfd6161e39f378b1bd8b41fef695920acc947952e4db6796776e3",
+      "bytes": 47095
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/12.png",
+      "sha256": "1b045323c2882e4c3a377be58d8dc58b17bd77a787f5a99f5091fc441c7fc820",
+      "bytes": 46370
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/13.png",
+      "sha256": "88962bb25c0cc111ab455ade54ccc3bab8689168d037bf60ae2cd52f0b81dc30",
+      "bytes": 47597
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/14.png",
+      "sha256": "20362317fd18f034b8fa82aa48e9015c284cfa8501c2732d09062657f150663f",
+      "bytes": 53441
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/15.png",
+      "sha256": "3ccdf2eed13cdf321d58d9c22511d862670160abae7065090ffe6e1c69946b81",
+      "bytes": 53454
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/16.png",
+      "sha256": "92d4b99203b59a01da5675ade15deb44b439575f88058bbd00454036d4228e7b",
+      "bytes": 26500
+    },
+    {
+      "file": "cad/V3_pcb/assembly/video/17.png",
+      "sha256": "c9cdad534d58fed0fc378801524fb6a7723c78d52077c3fc638e00aa3e3b1ed9",
+      "bytes": 26462
+    },
+    {
+      "file": "cad/V3_pcb/assembly/总览.png",
+      "sha256": "a3f9a534bc1fefeac3352d1d438e08385ea6f7ce8ed53a1da4959834ef538e10",
+      "bytes": 674949
+    },
+    {
+      "file": "cad/V3_pcb/assembly/镜头清单.csv",
+      "sha256": "5e40d9433cf85bc4f3b04604af1632785ac08533b947f7120b681efedf94826b",
+      "bytes": 7329
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.kicad_sym",
+      "sha256": "5e5c0c9250a478514d1a7191dc16ccb68cbd251c10bc7aa30d3a85033a34ab26",
+      "bytes": 18137
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/BZ1.kicad_mod",
+      "sha256": "76dcd37f1a1fc56bdc17aa8ec49a4b38c23e40656a7fd85937c7677ca9f0bb5e",
+      "bytes": 4598
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/D1.kicad_mod",
+      "sha256": "426844d9855b57e1ff6da2fbe49dbdce6b1438361bc4f020be1afc6db8243e0e",
+      "bytes": 4955
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/H1.kicad_mod",
+      "sha256": "6b8f9f65a07957d4a8a30b3329f52aa556ef23e0f5dca05e665ed7b946812dde",
+      "bytes": 1511
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/H2.kicad_mod",
+      "sha256": "1dc73aebad079d628d7fc54e149adf9365294298d03b276947ff6c4853dbe8ab",
+      "bytes": 1511
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/H3.kicad_mod",
+      "sha256": "6401f81948762e314d8b122a273954d8075332475864b22c90c28523d8e24efe",
+      "bytes": 1511
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/H4.kicad_mod",
+      "sha256": "50b3c022313d8a742b33879119dfd1f42d5d78aabf16407274e6f44df99ac21a",
+      "bytes": 1511
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/H5.kicad_mod",
+      "sha256": "006a5667c17d0b3a8bfb1f52182f05796583f82e1d468e299f548d558064eabf",
+      "bytes": 1511
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/H6.kicad_mod",
+      "sha256": "c8986047dce12079b79cb2a78df94fcd3ac56a1b495ff5d29bfd66220dbae07c",
+      "bytes": 1511
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/J1.kicad_mod",
+      "sha256": "26b335aa17ecb4f4c946df5352a747c4ff1b856b3c26d26112392ae9a3ff77f8",
+      "bytes": 5836
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/J2.kicad_mod",
+      "sha256": "65802c358cbe0b5e0e9676d5799bcf165835e68173ddd09bdcc484521201dffe",
+      "bytes": 5831
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/J4.kicad_mod",
+      "sha256": "de42e67bae6d81a545476296df2086a72035af02a9058f72e714d2dcf2b8c570",
+      "bytes": 7893
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/R1.kicad_mod",
+      "sha256": "d609b58fe5b071eab9be2da990d668495f9b91a7dbf1ad197e34e0f5e5fba967",
+      "bytes": 3286
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/R2.kicad_mod",
+      "sha256": "34f902f0f8eeb65b2e8544ff89026c48be405ec36acb1a8ad948f555cba6385e",
+      "bytes": 3286
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/R3.kicad_mod",
+      "sha256": "1fe23fd8d0cd0673b105c855770561b0a894fc5eacf9aaef78ba8f000d4b7cdc",
+      "bytes": 3286
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/SW1.kicad_mod",
+      "sha256": "f266cb634cabc07fd71185616c2d95cedfc04ba147bdfb0d54370822f121b8ff",
+      "bytes": 4784
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/SW2.kicad_mod",
+      "sha256": "4fcc88bbb82b8668ee3d8c9d99dae9f5a9d9ad931e39d9505c7a343331a35602",
+      "bytes": 4784
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/TP1.kicad_mod",
+      "sha256": "124ea6915e09a9646ae35a970655055d45a2b69b1d12e48892b593b5824178a7",
+      "bytes": 2233
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/TP2.kicad_mod",
+      "sha256": "57df121f56db3d2474f05a726df1121de66461a185a94e6add1ca8c4d0068def",
+      "bytes": 2233
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/TP3.kicad_mod",
+      "sha256": "d3166c7e9d1f519ecda8766423a1cadbdc96c116b3cced894d6401f54b523669",
+      "bytes": 2229
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/TP4.kicad_mod",
+      "sha256": "dae995f8cf19265388ad285be583e7efdc1ab5f014e9ae2b139556ec5599fbc4",
+      "bytes": 2235
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/TP5.kicad_mod",
+      "sha256": "c2a436dac76d95f841d9ac428c88b621bada949b2f6725e84cf669a17257e3c7",
+      "bytes": 2235
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/TP6.kicad_mod",
+      "sha256": "35b23c04a4d1e0d8cc38329925627043ee2f56fab03619b6d01c73e9a411b6d4",
+      "bytes": 2235
+    },
+    {
+      "file": "cad/V3_pcb/kicad/Control.pretty/TP7.kicad_mod",
+      "sha256": "15b0781c8e1ef562ce223a85324221ee0c77a6b063505c14a85d69a8a161fa8d",
+      "bytes": 2235
+    },
+    {
+      "file": "cad/V3_pcb/kicad/QueueCaller_Control.kicad_pcb",
+      "sha256": "f2018e7ea33973dff405ab327ddb5da5481b187309a666ea27ab1ddf60d0f12a",
+      "bytes": 266901
+    },
+    {
+      "file": "cad/V3_pcb/kicad/QueueCaller_Control.kicad_pro",
+      "sha256": "ccfa646e836eb5399ec63e35437e85c1af62f16618af6c402a4ecf8b50346cae",
+      "bytes": 10430
+    },
+    {
+      "file": "cad/V3_pcb/kicad/QueueCaller_Control.kicad_sch",
+      "sha256": "4fb5f5c8f63d1a1decc8bf5d408fd522321677002da535f23c236b18e14f53b0",
+      "bytes": 55213
+    },
+    {
+      "file": "cad/V3_pcb/kicad/fp-lib-table",
+      "sha256": "93fbdd2bf321c7703367d43bd8a0297fd5283aaa8976e4d2be3884d2205b879c",
+      "bytes": 157
+    },
+    {
+      "file": "cad/V3_pcb/kicad/power.kicad_sym",
+      "sha256": "94fde642cae3e3e0730f4b8fb7c1842f9c22b6a7d2b01bf0dab27a1521d8f4ee",
+      "bytes": 644
+    },
+    {
+      "file": "cad/V3_pcb/kicad/sym-lib-table",
+      "sha256": "26bebdc9937b08587ccf6ceac44c83fae710ed985eae5fd9320137b096546aa7",
+      "bytes": 279
+    },
+    {
+      "file": "cad/specs/hardware.yaml",
+      "sha256": "f2f85c354e53df329cc8da1131b98a15f4a621b453cbdbfe72d0ba0a8bfa4d33",
+      "bytes": 10160
+    },
+    {
+      "file": "docs/CAD_RELEASE_INDEX.json",
+      "sha256": "93258c9ce468974a7682070305b1816f55fc3b97578f9dcf575e2fa374d85419",
+      "bytes": 1655
+    },
+    {
+      "file": "docs/V1_FIRST_BUILD.md",
+      "sha256": "1ffab6f4efecdf69ee8dddf5785188939e3b7b3942a373a6b2d2a34231d52fa7",
+      "bytes": 1888
+    },
+    {
+      "file": "firmware/ble-status-poc/CMakeLists.txt",
+      "sha256": "84a3c9ade4f39bc7c241626f836ee077bde77c9618907f763bffd1cac9bf68fa",
+      "bytes": 171
+    },
+    {
+      "file": "firmware/ble-status-poc/README.md",
+      "sha256": "02e82a2c717bc5d3787c836b771646c316d166bbc65a000f7cca834c860600a2",
+      "bytes": 2709
+    },
+    {
+      "file": "firmware/ble-status-poc/V3_TEST.md",
+      "sha256": "988b714be00d5edd2e7b5b67b0284b21dbd5c4ffa15bda144cdd54040084223b",
+      "bytes": 3745
+    },
+    {
+      "file": "firmware/ble-status-poc/main/CMakeLists.txt",
+      "sha256": "32eb3c78b775ea74260e2e77a108801740b62964edcc1d51f697ed19ed341991",
+      "bytes": 418
+    },
+    {
+      "file": "firmware/ble-status-poc/main/Kconfig.projbuild",
+      "sha256": "f8a39978aaae7f2c525962d6d975c4fa4e254ff335b718051a66432f13ce74ac",
+      "bytes": 629
+    },
+    {
+      "file": "firmware/ble-status-poc/main/app_main.cpp",
+      "sha256": "e4e5aec2d9626d9131c6cc87598809a0f4b7c52b228a08b4da4d2c392ec7a14c",
+      "bytes": 11895
+    },
+    {
+      "file": "firmware/ble-status-poc/main/ble_status.c",
+      "sha256": "a9cea063114edf806708ebba867368fb139473216b951bdde5c61f09dbeddb09",
+      "bytes": 4181
+    },
+    {
+      "file": "firmware/ble-status-poc/main/ble_status.h",
+      "sha256": "449fda73e36b5c7860c10c94a5daedd916c61b685318f750993d60c0c229e9f2",
+      "bytes": 209
+    },
+    {
+      "file": "firmware/ble-status-poc/main/module_simulator.c",
+      "sha256": "c19b5801d98e653933a1cc80df51ebceb241cfaf7796035789b742f6c3bcc04e",
+      "bytes": 335
+    },
+    {
+      "file": "firmware/ble-status-poc/main/protocol.h",
+      "sha256": "470b2c99a3cfe759668c06f9a8352ddfb26896f9c69ba3ebfa19b32ea1267136",
+      "bytes": 900
+    },
+    {
+      "file": "firmware/ble-status-poc/main/v3/app_main.cpp",
+      "sha256": "f0e74372a59cf057cb9746dcbfd48049f0c5d2067be7e863d4d18d32bab9293b",
+      "bytes": 9092
+    },
+    {
+      "file": "firmware/ble-status-poc/main/v3/board.hpp",
+      "sha256": "55e2926d5744560e6521d02ad2a3a61094136a5f738df331388a65b40db1e79d",
+      "bytes": 900
+    },
+    {
+      "file": "firmware/ble-status-poc/partitions.supermini.csv",
+      "sha256": "10192f47a7f8e2c1a0b7ac51055f2c8a98ad8cfc4d2d860eccce3142013669ab",
+      "bytes": 182
+    },
+    {
+      "file": "firmware/ble-status-poc/sdkconfig.defaults",
+      "sha256": "fc18c1a3bb7e9840f61b4ffc78dc76145c7b90fe815dc285acf8eb6d0e637a73",
+      "bytes": 286
+    },
+    {
+      "file": "firmware/ble-status-poc/sdkconfig.supermini",
+      "sha256": "eae334693c6e3e0c039d81a85d47348db71716a2534423daa0052f14b8b09278",
+      "bytes": 206
+    },
+    {
+      "file": "firmware/ble-status-poc/sdkconfig.v3",
+      "sha256": "3a335ea92db2a0d43f8f50a5fa51030746bfe7c6b834688887081bb321793f2d",
+      "bytes": 59
+    },
+    {
+      "file": "firmware/ble-status-poc/tests/stubs/driver/gpio.h",
+      "sha256": "51dff377fa09c8fba207d985efef955fc87473e20dc42e177c292798c2ff8df4",
+      "bytes": 536
+    },
+    {
+      "file": "firmware/ble-status-poc/tests/stubs/esp_log.h",
+      "sha256": "5b759077eb883f8ebc5e9c218406152189b53ae9579982d67b9878aa38f1a592",
+      "bytes": 236
+    },
+    {
+      "file": "firmware/ble-status-poc/tests/stubs/esp_rom_sys.h",
+      "sha256": "ccb26deec78f78ffab9cce29be4bf2fbe1491787be620e4d3b647fded1f3e659",
+      "bytes": 46
+    },
+    {
+      "file": "firmware/ble-status-poc/tests/stubs/esp_timer.h",
+      "sha256": "f8cdb80a5667a12bfe8a1be27ce97e4c1ff297c1eba4219668150cb2a6c000c6",
+      "bytes": 62
+    },
+    {
+      "file": "firmware/ble-status-poc/tests/stubs/freertos/FreeRTOS.h",
+      "sha256": "0ccb47032f5fd0b9ddbd24467031540872bcf1ce7735888031243cd70e87fb82",
+      "bytes": 44
+    },
+    {
+      "file": "firmware/ble-status-poc/tests/stubs/freertos/task.h",
+      "sha256": "d8a6c0ba04a4e6210e0bd89fdc740be254da3a31a12ccbfeaf9381058ebfed53",
+      "bytes": 40
+    },
+    {
+      "file": "firmware/ble-status-poc/tests/v3_host_test.cpp",
+      "sha256": "a2a019af4ee1a32d908fd5f6b39669e4e9335a55288bed4d0c521e65f43606ea",
+      "bytes": 7049
+    },
+    {
+      "file": "share/flywire/firmware/CMakeLists.txt",
+      "sha256": "39592ac0f60d50f426b2433856cec65a1806bd457d56c458032cd7ed014456ee",
+      "bytes": 109
+    },
+    {
+      "file": "share/flywire/firmware/README.md",
+      "sha256": "48ec1766c0d6bd82fba9ffd450fd7bbc64e29fbd232bb8a17c942103d8ae5c9e",
+      "bytes": 1609
+    },
+    {
+      "file": "share/flywire/firmware/main/CMakeLists.txt",
+      "sha256": "fd7ee9cc68b740caaa8dc0579ca078f05157afd23f2d5b3e4c9305806f2dd0f7",
+      "bytes": 163
+    },
+    {
+      "file": "share/flywire/firmware/main/Kconfig.projbuild",
+      "sha256": "e4e97c97d95a87ee7238ba970feeef85f243529193db8e3a2b46361fd38b2242",
+      "bytes": 252
+    },
+    {
+      "file": "share/flywire/firmware/main/app_main.cpp",
+      "sha256": "1b9dce6cefd9ac7c50f6a6d74ed03da0814e825bf50d82757f119ffc71d97990",
+      "bytes": 6546
+    },
+    {
+      "file": "share/flywire/firmware/main/local_controls.hpp",
+      "sha256": "603e86af10a4dc981aa494cff9956e36344795afbcf575f6312bc96212282840",
+      "bytes": 2054
+    },
+    {
+      "file": "share/flywire/firmware/sdkconfig.defaults",
+      "sha256": "8d33fa97428fcc1f113283536fc15c79e0550fd44d436a4f34a6f8ce9d3f231e",
+      "bytes": 127
+    },
+    {
+      "file": "share/flywire/firmware/status_led.hpp",
+      "sha256": "332f9ca3df80fef11b4ccb6de4bdab4b159e4727f33f47cf4beaa50749e3ce31",
+      "bytes": 601
+    },
+    {
+      "file": "share/flywire/firmware/test_status_led.cpp",
+      "sha256": "29028f20ef53eff39c597ac3bf238cbf567bbac5b3195a3d8d413c76b465a0f1",
+      "bytes": 896
+    },
+    {
+      "file": "share/flywire/firmware/tests/local_controls_test.cpp",
+      "sha256": "f952cbaacc2b33257e172c66e3d21a014540d2428f602537237f4b3fe5095a74",
+      "bytes": 2928
+    },
+    {
+      "file": "share/flywire/wiring/QueueCaller-接线示意图.png",
+      "sha256": "3f51695dca0715cec4561442e6091e2bc526ae441f5c1a320f5009e918b06ae3",
+      "bytes": 351227
+    },
+    {
+      "file": "share/flywire/wiring/元器件脚序确认.md",
+      "sha256": "1ff719744aee7b5a64964947c0a77e260cb8e2233db5a3397e9d27ffdae64653",
+      "bytes": 2095
+    },
+    {
+      "file": "share/flywire/wiring/飞线样机接线说明.md",
+      "sha256": "00d6933ee08a158b59183b1e2b19ca120f9b69d959a4f8105925cc038aa0bd8b",
+      "bytes": 8628
+    },
+    {
+      "file": "tools/build_v3_firmware.sh",
+      "sha256": "f386567228da3a2ea4f9aa088678a3427e1807c1aa499e0461d54a617b43183f",
+      "bytes": 529
+    },
+    {
+      "file": "tools/check_simple_carrier.py",
+      "sha256": "87793f42e8d32c0b21df61515edb8c8033ee2a93a0d0ccfa78219d2eb89debaf",
+      "bytes": 5497
+    },
+    {
+      "file": "tools/check_v3_firmware.py",
+      "sha256": "ca82759a30b707044b5b866491b144729ad783a8838cd3bf20f91a9ce5f3f9c8",
+      "bytes": 2971
+    }
+  ],
+  "excluded": "commercial/customer roots, raw/media/generated covers, private evidence and supplier photos/datasheets",
+  "source_staging_only": true,
+  "upstream_license_notice": "THIRD_PARTY_NOTICES.md"
+}

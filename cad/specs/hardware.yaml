@@ -1,0 +1,267 @@
+project: QueueCaller
+updated: '2026-11-14'
+stage: PROVISIONAL
+current_geometry_release: QUEUECALLER_V1_FINAL_MECH_PCB_JLC_001
+units: mm
+canonical_native: cad/current/CAD/QueueCaller.FCStd
+canonical_parts: cad/current/specs/parts.json
+canonical_parameters_snapshot: cad/current/specs/parameters.json
+current_issues: cad/current/当前问题.md
+hardware:
+  esp32:
+    family: ESP32-C3 SuperMini
+    populated_connector: soldered_straight_male_pin_headers
+    mating_cable: Dupont_female_socket
+    connector_gender_status: user_confirmed_photo
+    evidence: evidence/ESP32_公排针_用户确认.png
+    pcb_nominal: {value: [18.0, 22.52, 1.6], source: third_party_and_assumed_thickness}
+    row_pitch: {value: 15.24, source: third_party}
+    pin_pitch: {value: 2.54, source: third_party}
+    actual_header_position_mapping: NOT_CONFIRMED
+    direct_flywire_gpio: {display_SCL: 4, display_SDA: 3, button_left: 1, button_right: 0, rgb_R: 5, rgb_G: 6, rgb_B: 7, buzzer_driver: 10}
+    direct_flywire_gpio_scope: local_test_only_not_pcb_v1
+    direct_flywire_pin_position_basis: user_supplied_SuperMini_pinout_2026_11_13_not_physical_test
+    pin_socket_and_wire_envelope: NOT_PHYSICALLY_VERIFIED
+    load_path: PCB_support_USB_end_stop_side_guides_keeper_to_enclosure
+    actual_underside_support_safety: NOT_VERIFIED
+  switch:
+    model: Y33_same_edge_two_terminals
+    quantity: 2
+    vendor_nominal: {value: [12, 12, 4.5], source: vendor_drawing}
+    body_measured_user_report: [11.92, 11.92, 3.12]
+    free_height_measured_user_report: 4.31
+    plunger_diameter: NOT_CONFIRMED
+    actuation_release_safe_travel: NOT_CONFIRMED
+    holder_physical_feedback: user_reports_holds_switch
+    latest_issues: R1_central_bore_enlarged_pending_fit_and_pushrod_calibration_0_60_0_80_pending_selection
+    evidence: evidence/Y33_商家原图.png
+  display:
+    model: TM1650_0_8inch_4digit_module
+    pcb_nominal: {value: [81.6, 25.8], source: vendor_drawing}
+    mounting_pitch: {value: [76.5, 20.5], source: vendor_drawing}
+    physical_glass_header_socket_and_bend: NOT_VERIFIED
+    evidence: evidence/02_数码管尺寸图.png
+  buzzer:
+    type: active_buzzer_user_confirmed
+    model: HNB09A03
+    model_basis: user_supplied_HNB09A_series_spec_and_user_confirmed_3V_variant_2026_11_13
+    nominal: {diameter: 9.0, length: 5.5, voltage: 3, lead_pitch: 5.0}
+    operating_voltage: {min: 1.5, max: 4.0, units: VDC, source: user_supplied_vendor_spec}
+    max_mean_current: {value: 30, units: mA, source: user_supplied_vendor_spec_not_measurement}
+    rated_frequency: {value: 3000, units: Hz, source: user_supplied_vendor_spec}
+    polarity: long_positive_short_negative_user_confirmed_2026_11_13_current_batch_only
+    lead_length_polarity_mapping: {long: positive, short: negative, source: user_confirmed, scope: current_user_batch_only}
+    standalone_test_connection: {long: 3V3, short: GND}
+    temporary_direct_gpio_connection: {long: GPIO10, short: GND, electrical_validation: NOT_VERIFIED}
+    user_test: old_silent_unit_discarded_replacement_direct_3V3_GND_test_planned_by_user_result_NOT_REPORTED
+    assistant_testing: stopped_at_user_request_2026_11_13
+    direction: side_right_plus_X
+    current_and_driver: NOT_CONFIRMED
+    evidence: evidence/蜂鸣器_HNB09A03_用户规格图.png
+  status_indicator:
+    type: 5mm_four_lead_RGB_common_cathode
+    vendor_dimensions: {body_d: 5.0, body_h: 8.7, flange_d: 5.8, flange_t: 1.0}
+    resistors_ohm: [330, 330, 330]
+    gpio_candidate: {R: 5, G: 6, B: 7, common: GND}
+    gpio_scope: direct_flywire_local_test_only_not_pcb_v1
+    physical_pinout: user_confirmed_2026_11_13_current_batch_only
+    pinout_left_to_right: [B, G, common_cathode_GND, R]
+    lead_length_left_to_right: [short, short, long, short]
+    viewing_orientation: user_current_view_long_third_red_rightmost_not_registered_to_flat_edge_or_bottom_view
+    pinout_record: docs/wiring/元器件脚序确认.md
+    evidence: evidence/LED5mm_RGB_common_cathode_用户尺寸图_20261111.png
+legacy_direct_wire_mounting:
+  pose: desktop_component_side_up_male_headers_and_female_sockets_below_board
+  assembly_policy: preconnect_Dupont_outside_enclosure_then_install_carrier_assembly
+  locator_count_maximum: 3
+  add_extra_male_locator_pins: false
+  actual_free_pin_positions: NOT_CONFIRMED
+  functional_connections_take_priority: true
+  printed_part_count: 13
+power:
+  default: carrier_external_USB_C_5V_C_C_advertised_at_least_1_5A
+  voice: false
+  battery: optional_population_and_independent_compartment_same_PCB_and_shell
+printer:
+  model: Bambu_Lab_P1S
+  material: PETG
+  nozzle_mm: {value: 0.4, source: existing_profile_not_physically_confirmed}
+  layer_mm: 0.20
+  actual_XY_Z_calibration: NOT_CONFIRMED
+  current_merged_3mf_slicing: PASS_BAMBU_STUDIO_2_8_2_61_CLI
+status_note: consolidation_and_mesh_checks_do_not_establish_physical_fit_or_print_release
+
+shell_current:
+  planar_outline_mm: [110, 72]
+  side_bay_extension_mm: 0
+  restored_wall_mm: 2.4
+  source: user_reports_extra_bay_unnecessary_in_actual_installation
+button_fit_test:
+  status: REMOVED_OBSOLETE_CALIBRATION_ONLY
+  directory: null
+  parts: 8
+  cap_extensions_mm: [0, 0.6, 0.8, 1.0, 1.2, 1.4]
+  bore_options_mm: [[10.4, 6.2], [10.8, 6.6]]
+  cap_stop_shoulder_mm: 8.0
+  slicing: PASS_P1S_PETG_0_4_0_20
+  physical_fit: NOT_VERIFIED
+
+joint_design_candidate:
+  {
+    "task": "QUEUECALLER-JOINT-DESIGN-RESUME-001",
+    "state": "DIGITAL_JOINT_DESIGN_PROMOTED_PROVISIONAL_FIRST_ARTICLE",
+    "active_index": "cad/pcb_v1/README.md",
+    "published_native_unchanged": false,
+    "interface": "cad/pcb_v1/MECHANICAL_INTERFACE.md",
+    "actual_pcb_source": "cad/pcb_v1/kicad/QueueCaller.kicad_pcb",
+    "PCB_sha256": "e90403d94fe12a61332230b4f45335342bdd009d08d97d08809aaa9360040d4f",
+    "SCH_sha256": "34c4d88afd72e02d95e7640c731af9bb40a924f3b431674b11d20c6702aa446b",
+    "mapping": {
+      "Xk": "X_plus_60",
+      "Yk": "Y_plus_40",
+      "F_z": 16,
+      "B_z": 17.6
+    },
+    "manufacturing_aux": [
+      17,
+      73
+    ],
+    "board_layers": 4,
+    "board_size_max": [
+      88,
+      65.5
+    ],
+    "board_thickness": 1.6,
+    "A": "REMOVED_DISCONTINUED_CARRIER_CONFIGURATION",
+    "B": "integrated_B3F1000_RGB_sidebuzzer_singlecarrier",
+    "SuperMini": {
+      "female": "2xSSQ-108-01-T-S",
+      "row_spacing": 15.24,
+      "pitch": 2.54,
+      "finished_tail_hole": 1.1,
+      "pad": 1.7,
+      "standard_pin_insertion_design": 6.0,
+      "manufacturer_insertion_range": [
+        3.68,
+        6.35
+      ],
+      "actual_variant_fit": "FIRST_ARTICLE_REQUIRED"
+    },
+    "selected_RGB": {
+      "MPN": "WP154A4SUREQBFZGC",
+      "pin1_to4": [
+        "R",
+        "CC_GND",
+        "B",
+        "G"
+      ],
+      "resistors": "3x1K1_1percent",
+      "driver": "TBD62783_highside",
+      "user_RGB_batch": "different_user_view_BGR_order_not_registered_to_flat_edge_not_auto_interchange"
+    },
+    "selected_buzzer": {
+      "MPN": "GMD0955YB-3V2700",
+      "max_body": [
+        9.2,
+        5.7
+      ],
+      "voltage": 3,
+      "driver": "MCP1700_3V_plus_DMN2056U_lowside",
+      "face": [
+        52,
+        -4,
+        16
+      ],
+      "cradle_d": 9.45,
+      "selected_polyester_liner": "QC-BZ-PET-LINER-4P5",
+      "A_lead_center_radius": 0.5,
+      "user_HNB09A03": "distinct_variant_not_auto_interchange"
+    },
+    "boost_feedback": {
+      "R18": "TE_CPF0603B732KE_732k_0p1percent_25ppm",
+      "R19": "Yageo_RT0603BRD07100KL_100k_0p1percent_25ppm"
+    },
+    "battery": {
+      "factory_pack": "QC-BAT-LP603450-1100-PH3-FL034",
+      "maximum_size": [
+        35,
+        53,
+        6.5
+      ],
+      "capacity_mAh": 1100,
+      "supplier_signed_variant": "REQUIRED_AT_SUPPLY_ACCEPTANCE",
+      "alternative_8mm": "BLOCKED_STRAP_COLLISION_NOT_INSTALLED_BOM"
+    },
+    "IO": {
+      "RGB_R": 0,
+      "RGB_G": 1,
+      "RGB_B": 3,
+      "button_A": 4,
+      "button_B": 5,
+      "SDA": 6,
+      "SCL": 7,
+      "buzzer": 10,
+      "reserved_strap": [
+        2,
+        8,
+        9
+      ],
+      "module_USB": [
+        18,
+        19
+      ],
+      "reserved_UART": [
+        20,
+        21
+      ]
+    },
+    "programming": "disconnect_externalUSB_and_battery;removeSuperMini_then_use_moduleUSB",
+    "power_budget": "CONDITIONAL_DESIGN_PASS_see_power_wca_check_and_COPPER_IR_BUDGET",
+    "physical_fit": "NOT_RUN",
+    "electrical_function": "NOT_RUN",
+    "slicing": "PASS_TARGET_STUDIO_CLI_GUI_NOT_RUN",
+    "production_release": false,
+    "print_release": false,
+    "prototype_order_gate": "cad/pcb_v1/ORDER_READINESS.md"
+  }
+hardware_observations_scope:
+  {
+    "scope": "hardware section preserves existing user batch and bench observations",
+    "new_carrier_selection": "joint_design_candidate and cad/pcb_v1/HARDWARE_STANDARD.md",
+    "no_physical_qualification_inferred": true
+  }
+
+mounting:
+  {
+    "scope": "current digital carrier design; physical fit NOT_RUN",
+    "custom_PCB_count": 1,
+    "F_surface_z": 16,
+    "B_surface_z": 17.6,
+    "six_NPTH_d": 2.4,
+    "printed_B_USB_BAT": [
+      9,
+      11
+    ],
+    "active_assembly_variant": "B_INTEGRATED_ONLY",
+    "load_path": "six PCB supports / independent cap guides-hardstops / USB endstop-sideguides / buzzer cradle-clamp-selectedliner",
+    "printed_release": false
+  }
+
+frozen_flywire_share:
+  path: share/flywire
+  maintenance: FROZEN_DO_NOT_MODIFY
+  direct_flywire_not_A_MODULES: true
+  files: [3MF, BOM, independent_firmware, wiring, assembly_notes]
+  qualification: PROVISIONAL_NOT_FULLY_VERIFIED
+
+final_eco:
+  task: QUEUECALLER-V1-FINAL-MECH-PCB-JLC-001
+  standard_module_input: LOCKED_REUSE_USER_CONFIRMED_NO_REPEATED_VARIANT_QUESTION
+  power_switch: {reference: SW3, MPN: OS102011MA1QS1, side: F, pin1_xy_mm: [-24, 31], travel_mm: 2, actuator: rear_plus_Y}
+  gate: PWR_PERMIT_through_SW3_to_BOOST_EN_R37_22k_retained
+  rear_service_channel: base_integral_filler_removed_with_cover_then_carrier_vertical_plus_Z
+  printed_parts_USB_BATTERY: [9, 11]
+  evidence: cad/pcb_v1/work/final_eco
+  physical_print_assembly_electrical: NOT_RUN
+  preferred_Ibat_0p99A: NOT_MET_BY_0p55A_CONDITIONAL_BUDGET_1p083321A
+  preferred_OFF_0p3mA: NOT_MET_RESISTIVE_BIAS_0p735mA_at4p2V

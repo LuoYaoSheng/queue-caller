@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-28",
+  "sources": [
+    {
+      "version": "V1",
+      "display_label": "本片版本 · 凸起飞线壳",
+      "file": "cad/V1_flywire/QueueCaller_V1.FCStd",
+      "sha256": "4db774747da120c393581a8ce6a6980817c5c2ae7f01c750de6d0fd0ddacb670",
+      "bytes": 301965,
+      "status": "User-confirmed historical assembly; no new whole-unit verification",
+      "license_original_design": "CERN-OHL-P-2.0",
+      "source_modified": false,
+      "bundled_third_party_rights": "SEE_ASSET_AUDIT"
+    },
+    {
+      "version": "V2",
+      "display_label": "新版飞线3D · 平直外壳改进",
+      "file": "cad/V2_flywire/QueueCaller_V2.FCStd",
+      "sha256": "a9c550a6ecd11f316841908cd2b608e3c04e1414d7721afa95787f65dda47489",
+      "bytes": 670515,
+      "status": "PROVISIONAL; latest USB fit remains NOT_RUN",
+      "license_original_design": "CERN-OHL-P-2.0",
+      "source_modified": false,
+      "bundled_third_party_rights": "SEE_ASSET_AUDIT"
+    },
+    {
+      "version": "V3",
+      "display_label": "新版PCB集成3D · 当前PCB方向",
+      "file": "cad/V3_pcb/CAD/QueueCaller_V3.FCStd",
+      "sha256": "824ed2512856856eadc48d293488b288c97a64ed469e422972d758599aba66cd",
+      "bytes": 535738,
+      "status": "PROVISIONAL; physical function/current/temperature/closure NOT_RUN",
+      "license_original_design": "CERN-OHL-P-2.0",
+      "source_modified": false,
+      "bundled_third_party_rights": "SEE_ASSET_AUDIT"
+    }
+  ],
+  "latest_version_label": "V3 (PCB integrated design); V2 remains the latest hand-wired enclosure line",
+  "public_remote_availability": "NOT_SYNCED_THIS_TURN",
+  "new_cad_generated": false
+}

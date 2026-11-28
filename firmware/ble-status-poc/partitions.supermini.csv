@@ -1,0 +1,4 @@
+# 4 MiB bench layout; both data areas must be verified free on the test board.
+# Name, Type, SubType, Offset, Size
+nvs,data,nvs,0x290000,0x6000
+factory,app,factory,0x2a0000,0x100000

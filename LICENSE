@@ -1,0 +1,35 @@
+# QueueCaller licensing / QueueCaller 许可范围
+
+Copyright (c) 2026 罗耀生 (LuoYaoSheng), for original QueueCaller contributions.
+User-selected license policy: 2026-11-28. This notice applies to material the
+project owner has the authority to license. Existing third-party notices remain.
+
+| Original project material | License | Full text |
+| --- | --- | --- |
+| Firmware and software/tool scripts authored for QueueCaller | MIT | LICENSES/MIT.txt |
+| Hardware design sources and original 3D/CAD designs, including V1, V2 and V3 | CERN-OHL-P-2.0 | LICENSES/CERN-OHL-P-2.0.txt |
+| Original project documentation and written tutorials | CC-BY-4.0 | LICENSES/CC-BY-4.0.txt |
+
+These are licenses for different classes of material, not three optional
+licenses for every file. For a mixed CAD or document file, this grant covers
+original project contributions only; it does not relicense embedded third-party
+geometry, diagrams, photos, software libraries or their trademarks.
+
+The open-source scope is the independently maintained offline/basic QueueCaller
+project. Commercial systems, customer material and software in other project
+roots are not included by this notice. Read docs/PROJECT_ROADMAP.md.
+
+Raw and edited video/audio, participant images, supplied/generated promotional
+covers, supplier photos/datasheets, imported component models, fonts, SDKs and
+other third-party dependencies are not automatically included in the three
+project grants. Their individual terms and publication rights are listed in the
+asset audit. Noto fonts retain OFL-1.1; upstream software retains its own license.
+
+For original hardware/CAD sources licensed under CERN-OHL-P-2.0, there is no
+warranty. See the full license for its conditions. Public source availability,
+physical verification and manufacturing readiness are separate states.
+
+中文：原创代码MIT；原创硬件和3D/CAD设计CERN-OHL-P v2；原创文档CC BY 4.0。
+本声明不将商用私有系统、第三方模型/图片/字体/SDK或视频、出镜和宣传封面
+自动改为上述许可。冻结文件不改字节；其原创部分按本范围声明授权，上游
+部分保留原许可。第三方未知权利仍逐项核对，不能据开源方向推定整包可再分发。

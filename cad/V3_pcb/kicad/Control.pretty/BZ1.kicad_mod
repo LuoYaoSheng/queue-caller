@@ -1,0 +1,259 @@
+(footprint "BZ1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "BZ1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0439d9e9-3f3e-4efd-ba22-c6475a58c8c0")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "HNB09A03 direct GPIO"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0f3ed5ae-e7a9-4ac0-89b6-73b45746da20")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" "${KIPRJMOD}/../../specs/evidence/蜂鸣器_HNB09A03_用户规格图.png"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0dbf75d7-3866-402e-a6e5-561719a4c72c")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e77667ad-e37f-4f52-af05-042b50335b58")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "FunctionalName" "BZ1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "40faf291-3d9a-460f-8ef8-35a5672cd130")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "MPN" "HNB09A03"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f008e965-8939-47cb-baee-4fb5de5b0244")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Manufacturer" "User existing batch"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ccff5a6e-f2dd-4468-a075-7282a8296f77")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "LCSC" "C252933"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d3a40b86-5c3c-4274-bdd5-d2c54fbe2cfa")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "AssemblyVariant" "B_INTEGRATED"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "90fd0183-7cf1-4be9-818e-7621171cbb2c")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "PowerVariant" "BOTH"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b5e3315-6264-42bc-af70-02a335f61d03")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Evidence" "ASSUMED"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a8c5e84f-d501-4a5c-b7d7-3a664ad4b8a0")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "BOM Comments" "Restore actual flywire test: long positive -> GPIO10, short negative -> GND. No added transistor or regulator. Current/SPL/thermal not measured."
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "75ac1afb-58ee-43f4-81f0-3541ad5869a6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 2.25 -4.75)
+		(end 8.25 -4.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "76a3d707-5b4d-4497-9fc8-e9303dac507c")
+	)
+	(fp_line
+		(start 2.25 4.75)
+		(end 2.25 -4.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "671ea7b6-c48f-4717-98ae-21326164519e")
+	)
+	(fp_line
+		(start 8.25 -4.75)
+		(end 8.25 4.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f3d76398-bafd-40f3-a81a-a45d4fabc62d")
+	)
+	(fp_line
+		(start 8.25 4.75)
+		(end 2.25 4.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f43371e9-6995-4a84-a125-3b98fc9ad0e5")
+	)
+	(fp_line
+		(start 2.5 -4.5)
+		(end 8 -4.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "878ca9e7-c919-4d5f-b960-ba3d1cf15f55")
+	)
+	(fp_line
+		(start 2.5 4.5)
+		(end 2.5 -4.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ed9959f2-eb31-4643-91f5-f34967584f7b")
+	)
+	(fp_line
+		(start 8 -4.5)
+		(end 8 4.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "98abcb39-fe22-4b08-9f69-42343b8fc988")
+	)
+	(fp_line
+		(start 8 4.5)
+		(end 2.5 4.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "fad9ab0f-a7ab-452e-b44b-5f14f52c9cf2")
+	)
+	(pad "1" smd roundrect
+		(at 0 -2.5)
+		(size 1.3 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(thermal_bridge_angle 45)
+		(uuid "c4b92a21-17cd-4b28-8f68-d79d8f588036")
+	)
+	(pad "2" smd roundrect
+		(at 0 2.5)
+		(size 1.3 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(thermal_bridge_angle 45)
+		(uuid "c54e2a2a-9050-417c-8e12-65faf7ede203")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../CAD/components/BZ1.step"
+		(offset
+			(xyz 0 0 -0.04)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,185 @@
+{
+  "units": "mm",
+  "revision": "V2-USB-ROOT-RELIEF-20261127",
+  "status": "PROVISIONAL",
+  "source": "QueueCaller_V2.FCStd",
+  "rear_wall_restore": {
+    "x_range": [
+      6.9,
+      31.1
+    ],
+    "yz_range": [
+      33.0,
+      8.4,
+      36.05,
+      46.2
+    ],
+    "reference_slice_x": 1.0,
+    "evidence": "Existing CAD planar rear wall and ordinary lid edge, restored from native same-YZ cross sections."
+  },
+  "esp_clip": {
+    "left_xy_bounds": [
+      4.0,
+      12.0,
+      10.35,
+      20.0
+    ],
+    "right_xy_bounds": [
+      27.65,
+      12.0,
+      34.0,
+      20.0
+    ],
+    "contact_z": 17.2,
+    "thickness": 2.4,
+    "corner_radius": 0.6,
+    "hole_d": 2.3,
+    "head_counterbore_d": 4.2,
+    "head_counterbore_depth": 0.8,
+    "screw_axes_xy": [
+      [
+        8.0,
+        16.0
+      ],
+      [
+        30.0,
+        16.0
+      ]
+    ],
+    "retained_screw": "nominal diameter 2 x 4 plastic screw; old head seat retained by 0.8-deep counterbore",
+    "evidence": "Design values; retain original 0.35-mm CAD PCB-edge overlap and source screw axes. Real safe board edge and screw fit require trial."
+  },
+  "esp_board_translation_mm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "retained_usb_envelope": {
+    "tail_width_thickness_exposed_length": [
+      11.0,
+      4.8,
+      14.0
+    ],
+    "jacket_od": 3.0,
+    "nominal_minimum_jacket_bend_radius": 5.0,
+    "axial_plug_release_travel": 9.0,
+    "dimension_evidence": "assumed; original candidate envelope, not measured",
+    "panel_hole_pitch": 16.13,
+    "panel_status": "ALIGNMENT_CONFIRMED_BY_USER; previous local seating FAIL; root-relief candidate fit NOT_RUN"
+  },
+  "usb_panel": {
+    "observation_id": "QC-PANEL-PHOTO-20261127",
+    "center_xz": [
+      -16.0,
+      24.0
+    ],
+    "flange_width_height": [
+      20.07,
+      6.82
+    ],
+    "port_width_height": [
+      8.85,
+      3.08
+    ],
+    "dimension_evidence": "measured; user reported, instrument and uncertainty not supplied",
+    "confirmed_hole_edge_to_short_long_edges": [
+      0.75,
+      2.19
+    ],
+    "hole_diameter": 2.44,
+    "hole_pitch": 16.13,
+    "hole_derivation": "Symmetric holes; diameter=6.82-2*2.19; pitch=20.07-2*(0.75+diameter/2). User confirmed edge-to-edge and axes.",
+    "recess_per_side_clearance": 0.25,
+    "recess_width_height": [
+      20.57,
+      7.32
+    ],
+    "recess_corner_radius": 0.25,
+    "recess_depth": 1.0,
+    "flange_thickness_assumed": 1.0,
+    "port_contour_interpretation": "8.85x3.08 retained as reported inner aperture; not the outer metal contour",
+    "wall_passage_metal_width_height": [
+      11.8,
+      4.8
+    ],
+    "wall_passage_tail_width_zmin_zmax": [
+      12.0,
+      21.15,
+      22.75
+    ],
+    "tail_pcb_retained_assumed_width_thickness": [
+      11.5,
+      1.1
+    ],
+    "boss_radius": 3.0,
+    "boss_front_y": 30.1,
+    "pilot_diameter": 1.65,
+    "screw_reference": {
+      "diameter": 2.0,
+      "under_head_length": 5.0,
+      "head_diameter": 3.8,
+      "head_height": 1.4,
+      "evidence": "assumed nominal plastic screw; fit/strength NOT_RUN"
+    },
+    "manufacturing_evidence": "Passage/relief and reference metal/solder root are provisional trial values, not inferred precise measurements from the photograph; confirmed flange/hole/recess alignment retained",
+    "alignment_feedback": "user confirmed 其他对齐了 on 2026-11-27; preserve hole axes and outer recess; does not certify fastener strength or full assembly",
+    "metal_outer_width_height_assumed": [
+      10.4,
+      4.0
+    ],
+    "root_relief_width_height_depth": [
+      12.4,
+      5.6,
+      0.8
+    ],
+    "root_relief_corner_radius": 0.6,
+    "solder_root_envelope_width_height_depth_assumed": [
+      12.0,
+      5.2,
+      0.7
+    ],
+    "solder_root_envelope_corner_radius_assumed": 0.6
+  },
+  "sensitivity_tail_envelopes_width_thickness_length": [
+    [
+      11.0,
+      4.8,
+      14.0
+    ],
+    [
+      12.0,
+      5.6,
+      16.0
+    ],
+    [
+      13.0,
+      6.4,
+      18.0
+    ]
+  ],
+  "lid_pose_z": [
+    0,
+    0.25,
+    0.5,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    12,
+    16,
+    20,
+    24,
+    32,
+    45
+  ],
+  "not_in_scope": [
+    "LED geometry redesign",
+    "bus R2 coupon integration",
+    "physical strength qualification",
+    "soldered USB tail measurements",
+    "sending print jobs"
+  ]
+}

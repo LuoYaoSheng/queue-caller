@@ -1,0 +1,16 @@
+menu "QueueCaller bench"
+config QC_MODULE_SIMULATOR
+    bool "Simulate a direct-flywire QueueCaller on a bare ESP32-C3"
+    default n
+    help
+        Do not touch application GPIOs. Return a simulated counter, display
+        unavailable, and the simulation bit in Device Info.
+config QC_V3_PCB
+    bool "Use the V3 removable-SuperMini PCB carrier (fixed GPIOs)"
+    depends on !QC_MODULE_SIMULATOR
+    default n
+    help
+        Working flywire map: RGB 5/6/7, Undo 1, Next 0,
+        display DAT 4 / CLK 3 at 3.3V, direct active buzzer 10.
+        Never scan other GPIOs. Use only on the V3 PCB, not flywire hardware.
+endmenu

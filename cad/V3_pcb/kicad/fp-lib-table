@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Control") (type "KiCad") (uri "${KIPRJMOD}/Control.pretty") (options "") (descr "Independent prototype landpatterns")))

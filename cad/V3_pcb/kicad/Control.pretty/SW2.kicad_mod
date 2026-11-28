@@ -1,0 +1,275 @@
+(footprint "SW2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "SW2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b329d31d-fb07-4377-ad7a-054128bcf279")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "B3F-1000"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5507d965-ed21-4aa6-be52-7401b1a15b8d")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" "${KIPRJMOD}/../datasheets/B3F.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "77bf84e5-64b8-4727-9604-6be16f7359ac")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "79d766d8-0915-46c6-8e7c-f536b47134fe")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "FunctionalName" "SW2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a015001-d8ff-4bb1-b8a9-b32c20b2e5ff")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "MPN" "B3F-1000"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6860fea7-50ee-44c8-a3f9-a65444c1fbe3")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Manufacturer" "Omron"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7d66fdb3-e713-4dc8-88f9-0d336929a249")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "LCSC" "C93157"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8ffc2cb6-c1b5-4842-865d-8eeed1d365b1")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "AssemblyVariant" "B_INTEGRATED"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "16f847f5-a60f-4abd-8f40-58534caf6872")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "PowerVariant" "BOTH"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6a3a6518-7087-440f-942c-2c0b9affb347")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Evidence" "VERIFIED"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4bddd73d-8846-4d39-bb7f-722eb439f338")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "BOM Comments" "Next GPIO0 to GND. MCU internal pull-up and software debounce; no external resistor."
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a9fcf7c3-33a2-45ca-9e19-353bd308ea75")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.4 -3.2)
+		(end 4.4 -3.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ad224801-364e-498f-849d-050fa51b4428")
+	)
+	(fp_line
+		(start -4.4 3.2)
+		(end -4.4 -3.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "eda07247-2867-4988-ae40-8d33e53b3fb7")
+	)
+	(fp_line
+		(start 4.4 -3.2)
+		(end 4.4 3.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d4e1dab3-c004-4de5-b993-af23602620dd")
+	)
+	(fp_line
+		(start 4.4 3.2)
+		(end -4.4 3.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "33ba35b4-d4ca-4978-82f0-31805cbbf56d")
+	)
+	(fp_line
+		(start -3 -3)
+		(end 3 -3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "9f30695b-9070-4cf7-ab57-0792b58bbc93")
+	)
+	(fp_line
+		(start -3 3)
+		(end -3 -3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "da90fd42-d6cd-41a8-90b7-9bfb55d3fd3e")
+	)
+	(fp_line
+		(start 3 -3)
+		(end 3 3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d0eb016f-ebd9-4902-927e-aa2760e17f60")
+	)
+	(fp_line
+		(start 3 3)
+		(end -3 3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "b6475425-3acc-4d99-a5b8-d1d374b204dc")
+	)
+	(pad "1" thru_hole circle
+		(at 3.25 -2.25)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d00e0554-1635-4974-8e11-9d5446ce03a6")
+	)
+	(pad "2" thru_hole circle
+		(at -3.25 -2.25)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ac495a33-daa2-42e1-b546-1f4256fd9977")
+	)
+	(pad "3" thru_hole circle
+		(at 3.25 2.25)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f66571a7-9eda-4bd3-89ab-381301f67e8c")
+	)
+	(pad "4" thru_hole circle
+		(at -3.25 2.25)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fa47a4b4-4035-4d59-bce9-cc70d6dd3ca2")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../CAD/components/SW2.step"
+		(offset
+			(xyz 0 0 -0.04)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

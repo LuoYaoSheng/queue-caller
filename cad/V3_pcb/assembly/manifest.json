@@ -1,0 +1,4518 @@
+{
+  "version": "V3",
+  "source": "cad/V3_pcb/CAD/QueueCaller_V3.FCStd",
+  "source_sha256": "824ed2512856856eadc48d293488b288c97a64ed469e422972d758599aba66cd",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "status": "原飞线接法转板PROVISIONAL；10个装配件，仅RGB三只330Ω；显示3.3V直连，蜂鸣器GPIO10直连，按钮内部上拉。无新增驱动/转换/稳压；USB线省略，实物NOT_RUN。",
+  "method": "native BREP tessellation; per-solid real cuts for LED detail; cropped software depth-buffer; no AI",
+  "new_geometry_created": false,
+  "cad_or_3mf_modified": false,
+  "assembly_path_this_run": "NOT_RUN; instructional offsets are not a motion proof",
+  "physical_fit_this_run": "NOT_RUN",
+  "steps": [
+    {
+      "id": "01",
+      "title": "准备主壳与PCB版零件",
+      "new": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER"
+      ],
+      "actions": [
+        "断开外部USB，电池PH保持断开。",
+        "核对R3控制板、B3F按钮和本版电源组件。",
+        "面板朝下垫高，蜂鸣器压片暂不装。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "V3仍用原B3F板载按钮，电气已恢复实测飞线脚表；只装三只330Ω。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": false,
+      "depends_on": [],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/01.png",
+      "video_background": "video/01.png",
+      "installation_sha256": "090727ac9021255b8e4df6ae1fe1c27da3e0e760f8219cd124115447fe0e5d47",
+      "video_sha256": "3941fbab4e3fa2183c1011a0996da40eb5d51d056066d8f423fde3cf09c6e399",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "02",
+      "title": "装入圆帽",
+      "new": [
+        "LEFT_CAP",
+        "RIGHT_CAP"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP"
+      ],
+      "actions": [
+        "两只帽由壳内向面板孔放入。",
+        "法兰留在内侧，确认可自由滑动。",
+        "后续装板后再设定推头自由间隙。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "01"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/02.png",
+      "video_background": "video/02.png",
+      "installation_sha256": "0f0e835a9d66bb9d4143489ca627ebb8e9b04ba5fa16aa765f773651731bfcfc",
+      "video_sha256": "ea07e06632cc7df0d1e65c4ad99dde5cc4f7346d0b539df50bc11c911aea7760",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "03",
+      "title": "安装导向与可调推头",
+      "new": [
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER"
+      ],
+      "actions": [
+        "导向与原壳柱对齐，先固定机械导向。",
+        "可调推头暂留自由间隙，不把帽压在开关上。",
+        "PCB落座后再核对触发、释放和独立止挡。"
+      ],
+      "fasteners": "沿用本版原导向螺钉/推头锁紧件",
+      "gate": "真实触发量、安全过行程与调节值需实测。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "02"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/03.png",
+      "video_background": "video/03.png",
+      "installation_sha256": "91ce71df4e4d89437e2a008f3ea760a2970353589608e9ce05d7014d7d4764cf",
+      "video_sha256": "6950f45c9bd7512aab6a128c6e33821697434df18393a385e6a12b5faecad27d",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "04",
+      "title": "固定显示模块和显示端接头",
+      "new": [
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED"
+      ],
+      "actions": [
+        "显示面对准面板窗口后固定四孔。",
+        "显示端GH转接件及应力夹先在可操作位置装好。",
+        "按原飞线：3V3/GND/CLK3/DAT4四线，不加电平转换。"
+      ],
+      "fasteners": "沿用原显示与GH固定件",
+      "gate": "沿用原显示3.3V供电，固件内部上拉；到板再验证显示。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "03"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/04.png",
+      "video_background": "video/04.png",
+      "installation_sha256": "880421eb0b0038bcfdbefcc4dd0e40e8275b4b8805d4371c64bbfc2a092dde10",
+      "video_sha256": "bcbd58463d837fb94c8aa779d3c98f9565dc03e20de74514478f33fa59274274",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "05",
+      "title": "将控制PCB落入六柱",
+      "new": [
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2"
+      ],
+      "actions": [
+        "蜂鸣器压片、紫板组件、主控、电池框仍未装。",
+        "已装器件的控制PCB沿−Z落入六柱。",
+        "自然落座后再装六颗固定螺钉，不弯板强拉。"
+      ],
+      "fasteners": "六颗原PCB固定螺钉；实际长度待确认",
+      "gate": "板上B3F/RGB/蜂鸣器属于本版控制PCB，不另装Y33/裸灯压片。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "04"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/05.png",
+      "video_background": "video/05.png",
+      "installation_sha256": "fcf82227a01cdf7947a84eb0f07755b0e85f6f89a5250f3e9afac857f6070fbe",
+      "video_sha256": "18be34111b8a201e91a05ec689dd0e5a44ebc24eec9f0db48e0021d91ea332d9",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "06",
+      "title": "PCB就位后再装蜂鸣器压片",
+      "new": [
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER"
+      ],
+      "actions": [
+        "先确认板上蜂鸣器在声道和鞍座内落位。",
+        "再装衬片、压片和两颗原紧固件。",
+        "声孔朝右，压持力由鞍座/壳体承担。"
+      ],
+      "fasteners": "沿用原蜂鸣器压片螺钉×2",
+      "gate": "压片不能预先堵住PCB和蜂鸣器的装入通道。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "05"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/06.png",
+      "video_background": "video/06.png",
+      "installation_sha256": "bbfff1a587e1ab8c223e7282e291f26d22fcf10e239507b636719ff9a21de313",
+      "video_sha256": "e4858814e94a296fdff3186c88e60fb58c4ea6b2ba32f752a0b165a0d65ad846",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "07",
+      "title": "壳外装好紫板与两只压片",
+      "new": [
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS"
+      ],
+      "visible": [
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS"
+      ],
+      "actions": [
+        "紫板先落入独立托架，检查拟接触板边安全区。",
+        "两片压片只压安全板边，不压芯片/电感/USB壳。",
+        "先在壳外装好整个单元，再放入主壳。"
+      ],
+      "fasteners": "紫板压片：M1.6×4参考×2",
+      "gate": "紫板双面高度、焊盘和板边安全区尚未实测。",
+      "mode": "bench",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "局部预装图，其他整机件暂不显示。",
+      "arrows": false,
+      "depends_on": [
+        "06"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/07.png",
+      "video_background": "video/07.png",
+      "installation_sha256": "f4b48a037a981365bbce7c2bcd0461d755492736aff88fbc2abb621edc5e173d",
+      "video_sha256": "20163b94ef9aa3fcafa740f9c6393f96fcadfc6e3c967a0243b57e6e8a3aa225",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "08",
+      "title": "紫板单元先在前方降入",
+      "new": [
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER",
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS"
+      ],
+      "actions": [
+        "将完整紫板/托架/压片单元放在最终位置前方1mm。",
+        "保持这1mm前移量，沿−Z降到安装高度。",
+        "不要把突出USB母座从后口上沿硬穿。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "两段装入顺序来自既有CAD采样，实际手指/线束仍待验。",
+      "mode": "install",
+      "offset": [
+        0,
+        -1,
+        9
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "07"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/08.png",
+      "video_background": "video/08.png",
+      "installation_sha256": "253e95cab9fdaecfdf3259f9073275b184b98aca9ac077ed2dceedd88eac8a19",
+      "video_sha256": "9937376185b121284bfc567ddbb455394fe5cd822780b6db5b2d103600c5248c",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "09",
+      "title": "再向后滑1mm并固定托架",
+      "new": [
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS",
+        "PURPLE_REAR_M2x6_REFERENCE"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER",
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS",
+        "PURPLE_REAR_M2x6_REFERENCE"
+      ],
+      "actions": [
+        "单元到达高度后，向后壁+Y滑1mm。",
+        "USB进入后口，托架翼对准后壁定位座。",
+        "从外后侧固定两颗螺钉，插拔力走托架和壳壁。"
+      ],
+      "fasteners": "托架后壁：M2×6参考×2",
+      "gate": "维修逆向先前移1mm再抬出，不原位垂直抽紫板。",
+      "mode": "install",
+      "offset": [
+        0,
+        -1,
+        0
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "08"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        },
+        "PURPLE_REAR_M2x6_REFERENCE": {
+          "native_object": "PURPLE_REAR_M2x6_REFERENCE",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/09.png",
+      "video_background": "video/09.png",
+      "installation_sha256": "70d0331f9a0f4ceeef15c81267515fd444cd0038175c46f8e69cd1e3b623390e",
+      "video_sha256": "973105990c04b8ba092015aff907757bbc8c63f88a70500e23b804ebbfd9804b",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "10",
+      "title": "核对转接USB供电与绝缘",
+      "new": [
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+        "PH_TO_PURPLE_BAT_1",
+        "PH_TO_PURPLE_BAT_2"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER",
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS",
+        "PURPLE_REAR_M2x6_REFERENCE",
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+        "PH_TO_PURPLE_BAT_1",
+        "PH_TO_PURPLE_BAT_2"
+      ],
+      "actions": [
+        "外部电源统一转USB公头，插入SuperMini原生USB。",
+        "显示由主控3V3供电；蜂鸣器正极GPIO10、负极GND。",
+        "原飞线供电与驱动保持，仅RGB三只330Ω。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "USB转接线未建模、插头及合盖路径待验证；不得沿旧图接J3。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "新电源到SuperMini的USB公头与完整线束省略，不能据此确认可合盖。",
+      "arrows": false,
+      "depends_on": [
+        "09"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        },
+        "PURPLE_REAR_M2x6_REFERENCE": {
+          "native_object": "PURPLE_REAR_M2x6_REFERENCE",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_1": {
+          "native_object": "PH_TO_PURPLE_BAT_1",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_2": {
+          "native_object": "PH_TO_PURPLE_BAT_2",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/10.png",
+      "video_background": "video/10.png",
+      "installation_sha256": "a62c1a669c62a886d446feebe6b2d0e35ed6209c3de57f46c6d16c8350106fcb",
+      "video_sha256": "9d3ca82d05cdbfe00705e41200a9512761d5e607858436470a54bee565795086",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "11",
+      "title": "平行插入SuperMini主控",
+      "new": [
+        "SuperMini_MALE_HEADERS"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER",
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS",
+        "PURPLE_REAR_M2x6_REFERENCE",
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+        "PH_TO_PURPLE_BAT_1",
+        "PH_TO_PURPLE_BAT_2",
+        "SuperMini_MALE_HEADERS"
+      ],
+      "actions": [
+        "核对两条排母方向和主控针位，平行插入。",
+        "按实物可靠接触深度落座，不强压至假定高度。",
+        "装主控后紫板压片螺钉会被遮住，所以主控后装。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "C27438插深及装高仍待测；USB公头插入主控的空间和承力尚未验。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "10"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        },
+        "PURPLE_REAR_M2x6_REFERENCE": {
+          "native_object": "PURPLE_REAR_M2x6_REFERENCE",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_1": {
+          "native_object": "PH_TO_PURPLE_BAT_1",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_2": {
+          "native_object": "PH_TO_PURPLE_BAT_2",
+          "solid_indices": "all"
+        },
+        "SuperMini_MALE_HEADERS": {
+          "native_object": "SuperMini_MALE_HEADERS",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/11.png",
+      "video_background": "video/11.png",
+      "installation_sha256": "90c2abc815289ac9f385ab20385ef04eba9c4bd0e3bdf483f6ebc47519a20043",
+      "video_sha256": "bf4bbfc656dcfd6161e39f378b1bd8b41fef695920acc947952e4db6796776e3",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "12",
+      "title": "先安装空电池框",
+      "new": [
+        "FRAME_BOLTS_LOWER",
+        "RIM_SPACER_16mm_OPTION"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER",
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS",
+        "PURPLE_REAR_M2x6_REFERENCE",
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+        "PH_TO_PURPLE_BAT_1",
+        "PH_TO_PURPLE_BAT_2",
+        "SuperMini_MALE_HEADERS",
+        "FRAME_BOLTS_LOWER",
+        "RIM_SPACER_16mm_OPTION"
+      ],
+      "actions": [
+        "保持电池未装，空框沿−Z落到壳体定位边。",
+        "两鞍座、端挡和PH停车台随框一起落位。",
+        "框四角自然贴合后再交替锁紧。"
+      ],
+      "fasteners": "电池框：M2×6参考×4",
+      "gate": "电池后装，避免挡住主PCB和托架操作。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        8
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "11"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        },
+        "PURPLE_REAR_M2x6_REFERENCE": {
+          "native_object": "PURPLE_REAR_M2x6_REFERENCE",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_1": {
+          "native_object": "PH_TO_PURPLE_BAT_1",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_2": {
+          "native_object": "PH_TO_PURPLE_BAT_2",
+          "solid_indices": "all"
+        },
+        "SuperMini_MALE_HEADERS": {
+          "native_object": "SuperMini_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "FRAME_BOLTS_LOWER": {
+          "native_object": "FRAME_M2x6_REFERENCE",
+          "solid_indices": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "RIM_SPACER_16mm_OPTION": {
+          "native_object": "RIM_SPACER_16mm_OPTION",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/12.png",
+      "video_background": "video/12.png",
+      "installation_sha256": "54dc531ced1fd1698ff352352c405436a2156d9ad3f97a410c1416e5eb71252d",
+      "video_sha256": "1b045323c2882e4c3a377be58d8dc58b17bd77a787f5a99f5091fc441c7fc820",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "13",
+      "title": "放入成品保护电池并束紧",
+      "new": [
+        "BATTERY_STRAPS_5mm_ASSUMED",
+        "HUAYPG_BODY_RAISED_OPTION"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER",
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS",
+        "PURPLE_REAR_M2x6_REFERENCE",
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+        "PH_TO_PURPLE_BAT_1",
+        "PH_TO_PURPLE_BAT_2",
+        "SuperMini_MALE_HEADERS",
+        "FRAME_BOLTS_LOWER",
+        "RIM_SPACER_16mm_OPTION",
+        "BATTERY_STRAPS_5mm_ASSUMED",
+        "HUAYPG_BODY_RAISED_OPTION"
+      ],
+      "actions": [
+        "成品电池放在两个鞍座内，保留原厂保护。",
+        "两条5mm软束带穿槽，搭接放在前上方。",
+        "固定电池本体，不勒压PCM、包膜接缝和出线根部。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "Ø18×65为商品参考；含保护/包膜的最大外形须实测。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "本步暂省略电池柔线，只说明电池和束带落位。",
+      "arrows": false,
+      "depends_on": [
+        "12"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        },
+        "PURPLE_REAR_M2x6_REFERENCE": {
+          "native_object": "PURPLE_REAR_M2x6_REFERENCE",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_1": {
+          "native_object": "PH_TO_PURPLE_BAT_1",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_2": {
+          "native_object": "PH_TO_PURPLE_BAT_2",
+          "solid_indices": "all"
+        },
+        "SuperMini_MALE_HEADERS": {
+          "native_object": "SuperMini_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "FRAME_BOLTS_LOWER": {
+          "native_object": "FRAME_M2x6_REFERENCE",
+          "solid_indices": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "RIM_SPACER_16mm_OPTION": {
+          "native_object": "RIM_SPACER_16mm_OPTION",
+          "solid_indices": "all"
+        },
+        "BATTERY_STRAPS_5mm_ASSUMED": {
+          "native_object": "BATTERY_STRAPS_5mm_ASSUMED",
+          "solid_indices": "all"
+        },
+        "HUAYPG_BODY_RAISED_OPTION": {
+          "native_object": "HUAYPG_BODY_RAISED_OPTION",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/13.png",
+      "video_background": "video/13.png",
+      "installation_sha256": "94fd00044060a216f7f62550a7a5aec0241da5d8b139e9fdd3d0853d6001f094",
+      "video_sha256": "88962bb25c0cc111ab455ade54ccc3bab8689168d037bf60ae2cd52f0b81dc30",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "14",
+      "title": "停放PH接头并整理电池引线",
+      "new": [
+        "BATTERY_FACTORY_LEAD_1",
+        "BATTERY_FACTORY_LEAD_2",
+        "BATTERY_PH2_FEMALE_CONTACT_PLUG",
+        "PH2_INLINE_MATE_ASSUMED",
+        "PH_FOAM_PAD_ASSUMED",
+        "PH_PARK_TIE_ASSUMED"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER",
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS",
+        "PURPLE_REAR_M2x6_REFERENCE",
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+        "PH_TO_PURPLE_BAT_1",
+        "PH_TO_PURPLE_BAT_2",
+        "SuperMini_MALE_HEADERS",
+        "FRAME_BOLTS_LOWER",
+        "RIM_SPACER_16mm_OPTION",
+        "BATTERY_STRAPS_5mm_ASSUMED",
+        "HUAYPG_BODY_RAISED_OPTION",
+        "BATTERY_FACTORY_LEAD_1",
+        "BATTERY_FACTORY_LEAD_2",
+        "BATTERY_PH2_FEMALE_CONTACT_PLUG",
+        "PH2_INLINE_MATE_ASSUMED",
+        "PH_FOAM_PAD_ASSUMED",
+        "PH_PARK_TIE_ASSUMED"
+      ],
+      "actions": [
+        "断电核对PH配接方向和实测极性，不凭红黑猜。",
+        "将接头壳停放在泡棉台，用软带固定外壳。",
+        "保持出线自然弯曲，多余原厂线不靠强折塞入。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "PH配对端仍为假设包络，只属于外部电源组件；控制板无J3。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "软线仅示最终规划，不代表实际穿槽/余长已验证。",
+      "arrows": false,
+      "depends_on": [
+        "13"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        },
+        "PURPLE_REAR_M2x6_REFERENCE": {
+          "native_object": "PURPLE_REAR_M2x6_REFERENCE",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_1": {
+          "native_object": "PH_TO_PURPLE_BAT_1",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_2": {
+          "native_object": "PH_TO_PURPLE_BAT_2",
+          "solid_indices": "all"
+        },
+        "SuperMini_MALE_HEADERS": {
+          "native_object": "SuperMini_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "FRAME_BOLTS_LOWER": {
+          "native_object": "FRAME_M2x6_REFERENCE",
+          "solid_indices": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "RIM_SPACER_16mm_OPTION": {
+          "native_object": "RIM_SPACER_16mm_OPTION",
+          "solid_indices": "all"
+        },
+        "BATTERY_STRAPS_5mm_ASSUMED": {
+          "native_object": "BATTERY_STRAPS_5mm_ASSUMED",
+          "solid_indices": "all"
+        },
+        "HUAYPG_BODY_RAISED_OPTION": {
+          "native_object": "HUAYPG_BODY_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "BATTERY_FACTORY_LEAD_1": {
+          "native_object": "BATTERY_FACTORY_LEAD_1",
+          "solid_indices": "all"
+        },
+        "BATTERY_FACTORY_LEAD_2": {
+          "native_object": "BATTERY_FACTORY_LEAD_2",
+          "solid_indices": "all"
+        },
+        "BATTERY_PH2_FEMALE_CONTACT_PLUG": {
+          "native_object": "BATTERY_PH2_FEMALE_CONTACT_PLUG",
+          "solid_indices": "all"
+        },
+        "PH2_INLINE_MATE_ASSUMED": {
+          "native_object": "PH2_INLINE_MATE_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_FOAM_PAD_ASSUMED": {
+          "native_object": "PH_FOAM_PAD_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_PARK_TIE_ASSUMED": {
+          "native_object": "PH_PARK_TIE_ASSUMED",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/14.png",
+      "video_background": "video/14.png",
+      "installation_sha256": "8edaaed2f5e12b0f64f84817078a89d8f4c8557ba9a57c2ff8b8f950aa4792f9",
+      "video_sha256": "20362317fd18f034b8fa82aa48e9015c284cfa8501c2732d09062657f150663f",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "15",
+      "title": "连接显示线并检查全部线束",
+      "new": [
+        "PCB1_MAIN_GH_PLUG",
+        "PCB1_TM1650_4P_HARNESS"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER",
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS",
+        "PURPLE_REAR_M2x6_REFERENCE",
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+        "PH_TO_PURPLE_BAT_1",
+        "PH_TO_PURPLE_BAT_2",
+        "SuperMini_MALE_HEADERS",
+        "FRAME_BOLTS_LOWER",
+        "RIM_SPACER_16mm_OPTION",
+        "BATTERY_STRAPS_5mm_ASSUMED",
+        "HUAYPG_BODY_RAISED_OPTION",
+        "BATTERY_FACTORY_LEAD_1",
+        "BATTERY_FACTORY_LEAD_2",
+        "BATTERY_PH2_FEMALE_CONTACT_PLUG",
+        "PH2_INLINE_MATE_ASSUMED",
+        "PH_FOAM_PAD_ASSUMED",
+        "PH_PARK_TIE_ASSUMED",
+        "PCB1_MAIN_GH_PLUG",
+        "PCB1_TM1650_4P_HARNESS"
+      ],
+      "actions": [
+        "插合显示4芯线：3V3/GND/CLK3/DAT4。",
+        "按钮内部上拉、蜂鸣器直驱、RGB三只330Ω，均按原接法。",
+        "检查所有接头、带扣和余线均避开底盖与按钮。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "完整实物柔线、扣头与电源功能尚未验收。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": false,
+      "depends_on": [
+        "14"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        },
+        "PURPLE_REAR_M2x6_REFERENCE": {
+          "native_object": "PURPLE_REAR_M2x6_REFERENCE",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_1": {
+          "native_object": "PH_TO_PURPLE_BAT_1",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_2": {
+          "native_object": "PH_TO_PURPLE_BAT_2",
+          "solid_indices": "all"
+        },
+        "SuperMini_MALE_HEADERS": {
+          "native_object": "SuperMini_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "FRAME_BOLTS_LOWER": {
+          "native_object": "FRAME_M2x6_REFERENCE",
+          "solid_indices": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "RIM_SPACER_16mm_OPTION": {
+          "native_object": "RIM_SPACER_16mm_OPTION",
+          "solid_indices": "all"
+        },
+        "BATTERY_STRAPS_5mm_ASSUMED": {
+          "native_object": "BATTERY_STRAPS_5mm_ASSUMED",
+          "solid_indices": "all"
+        },
+        "HUAYPG_BODY_RAISED_OPTION": {
+          "native_object": "HUAYPG_BODY_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "BATTERY_FACTORY_LEAD_1": {
+          "native_object": "BATTERY_FACTORY_LEAD_1",
+          "solid_indices": "all"
+        },
+        "BATTERY_FACTORY_LEAD_2": {
+          "native_object": "BATTERY_FACTORY_LEAD_2",
+          "solid_indices": "all"
+        },
+        "BATTERY_PH2_FEMALE_CONTACT_PLUG": {
+          "native_object": "BATTERY_PH2_FEMALE_CONTACT_PLUG",
+          "solid_indices": "all"
+        },
+        "PH2_INLINE_MATE_ASSUMED": {
+          "native_object": "PH2_INLINE_MATE_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_FOAM_PAD_ASSUMED": {
+          "native_object": "PH_FOAM_PAD_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_PARK_TIE_ASSUMED": {
+          "native_object": "PH_PARK_TIE_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PCB1_MAIN_GH_PLUG": {
+          "native_object": "PCB1_MAIN_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_TM1650_4P_HARNESS": {
+          "native_object": "PCB1_TM1650_4P_HARNESS",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/15.png",
+      "video_background": "video/15.png",
+      "installation_sha256": "c166afce04a3bd12967c074b747f82edc7bdef36e700bc9847fdc5fc7fe4b4ea",
+      "video_sha256": "3ccdf2eed13cdf321d58d9c22511d862670160abae7065090ffe6e1c69946b81",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "16",
+      "title": "自然合上加高底盖",
+      "new": [
+        "FRAME_BOLTS_UPPER",
+        "LID_RAISED_16mm_OPTION"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER",
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS",
+        "PURPLE_REAR_M2x6_REFERENCE",
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+        "PH_TO_PURPLE_BAT_1",
+        "PH_TO_PURPLE_BAT_2",
+        "SuperMini_MALE_HEADERS",
+        "FRAME_BOLTS_LOWER",
+        "RIM_SPACER_16mm_OPTION",
+        "BATTERY_STRAPS_5mm_ASSUMED",
+        "HUAYPG_BODY_RAISED_OPTION",
+        "BATTERY_FACTORY_LEAD_1",
+        "BATTERY_FACTORY_LEAD_2",
+        "BATTERY_PH2_FEMALE_CONTACT_PLUG",
+        "PH2_INLINE_MATE_ASSUMED",
+        "PH_FOAM_PAD_ASSUMED",
+        "PH_PARK_TIE_ASSUMED",
+        "PCB1_MAIN_GH_PLUG",
+        "PCB1_TM1650_4P_HARNESS",
+        "FRAME_BOLTS_UPPER",
+        "LID_RAISED_16mm_OPTION"
+      ],
+      "actions": [
+        "断开外USB和电池，先试合不强拉。",
+        "底盖沿−Z自然落座，观察是否挤线/压带扣。",
+        "贴合后交替轻拧四颗盖螺钉，再复查按钮。"
+      ],
+      "fasteners": "底盖：M2×6参考×4",
+      "gate": "盖隙来自规划包络，实际剩余线长仍须试装。",
+      "mode": "install",
+      "offset": [
+        0,
+        0,
+        12
+      ],
+      "direction": [
+        0.22,
+        0.45,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "omission": "",
+      "arrows": true,
+      "depends_on": [
+        "15"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        },
+        "PURPLE_REAR_M2x6_REFERENCE": {
+          "native_object": "PURPLE_REAR_M2x6_REFERENCE",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_1": {
+          "native_object": "PH_TO_PURPLE_BAT_1",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_2": {
+          "native_object": "PH_TO_PURPLE_BAT_2",
+          "solid_indices": "all"
+        },
+        "SuperMini_MALE_HEADERS": {
+          "native_object": "SuperMini_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "FRAME_BOLTS_LOWER": {
+          "native_object": "FRAME_M2x6_REFERENCE",
+          "solid_indices": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "RIM_SPACER_16mm_OPTION": {
+          "native_object": "RIM_SPACER_16mm_OPTION",
+          "solid_indices": "all"
+        },
+        "BATTERY_STRAPS_5mm_ASSUMED": {
+          "native_object": "BATTERY_STRAPS_5mm_ASSUMED",
+          "solid_indices": "all"
+        },
+        "HUAYPG_BODY_RAISED_OPTION": {
+          "native_object": "HUAYPG_BODY_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "BATTERY_FACTORY_LEAD_1": {
+          "native_object": "BATTERY_FACTORY_LEAD_1",
+          "solid_indices": "all"
+        },
+        "BATTERY_FACTORY_LEAD_2": {
+          "native_object": "BATTERY_FACTORY_LEAD_2",
+          "solid_indices": "all"
+        },
+        "BATTERY_PH2_FEMALE_CONTACT_PLUG": {
+          "native_object": "BATTERY_PH2_FEMALE_CONTACT_PLUG",
+          "solid_indices": "all"
+        },
+        "PH2_INLINE_MATE_ASSUMED": {
+          "native_object": "PH2_INLINE_MATE_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_FOAM_PAD_ASSUMED": {
+          "native_object": "PH_FOAM_PAD_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_PARK_TIE_ASSUMED": {
+          "native_object": "PH_PARK_TIE_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PCB1_MAIN_GH_PLUG": {
+          "native_object": "PCB1_MAIN_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_TM1650_4P_HARNESS": {
+          "native_object": "PCB1_TM1650_4P_HARNESS",
+          "solid_indices": "all"
+        },
+        "FRAME_BOLTS_UPPER": {
+          "native_object": "FRAME_M2x6_REFERENCE",
+          "solid_indices": [
+            1,
+            3,
+            5,
+            7
+          ]
+        },
+        "LID_RAISED_16mm_OPTION": {
+          "native_object": "LID_RAISED_16mm_OPTION",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/16.png",
+      "video_background": "video/16.png",
+      "installation_sha256": "c04b2d67e6eeed27dfffaed1bf3bd16a4b1f339ca73e6c82b020d15638da657b",
+      "video_sha256": "92d4b99203b59a01da5675ade15deb44b439575f88058bbd00454036d4228e7b",
+      "duration_seconds_suggestion": 7
+    },
+    {
+      "id": "17",
+      "title": "检查外USB与维修顺序",
+      "new": [
+        "USB_EXTERNAL_CABLE_ASSUMED",
+        "USB_EXTERNAL_PLUG_ASSUMED"
+      ],
+      "visible": [
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+        "LEFT_CAP",
+        "RIGHT_CAP",
+        "CAP_ADJUST_LOCKNUT_LEFT",
+        "CAP_ADJUST_LOCKNUT_RIGHT",
+        "CAP_ADJUST_SCREW_LEFT",
+        "CAP_ADJUST_SCREW_RIGHT",
+        "LEFT_SWITCH_RETAINER",
+        "PCB1_SCREW_0_SWITCH",
+        "PCB1_SCREW_1_SWITCH",
+        "PCB1_SCREW_2_SWITCH",
+        "PCB1_SCREW_3_SWITCH",
+        "RIGHT_SWITCH_RETAINER",
+        "DISPLAY_SCREWS_REFERENCE",
+        "Digits_VISUAL_ONLY",
+        "Display_Glass_ASSUMED",
+        "Display_PCB",
+        "PCB1_DISPLAY_GH_CLIP",
+        "PCB1_DISPLAY_GH_HEADER",
+        "PCB1_DISPLAY_GH_PLUG",
+        "PCB1_DISPLAY_GH_SADDLE",
+        "PCB1_DISPLAY_TERMINATION",
+        "Rear_S1_S2_ASSUMED",
+        "TM1650_IC_ASSUMED",
+        "Control_PCB_FINISHED_1p6",
+        "PCB1_MOUNT_SCREW_0",
+        "PCB1_MOUNT_SCREW_1",
+        "PCB1_MOUNT_SCREW_2",
+        "PCB1_MOUNT_SCREW_3",
+        "PCB1_MOUNT_SCREW_4",
+        "PCB1_MOUNT_SCREW_5",
+        "PCB_BZ1",
+        "PCB_D1",
+        "PCB_J1",
+        "PCB_J2",
+        "PCB_J4",
+        "PCB_R1",
+        "PCB_R2",
+        "PCB_R3",
+        "PCB_SW1",
+        "PCB_SW2",
+        "BUZZER_PET_LINER",
+        "BUZZER_RETAINER",
+        "PCB1_SCREW_10_BUZZER",
+        "PCB1_SCREW_11_BUZZER",
+        "PURPLE_BOARD_RAISED_OPTION",
+        "PURPLE_M1p6x4_SCREWS_ASSUMED",
+        "PURPLE_REMOVABLE_CARRIER",
+        "PURPLE_RETAINING_TABS",
+        "PURPLE_REAR_M2x6_REFERENCE",
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+        "PH_TO_PURPLE_BAT_1",
+        "PH_TO_PURPLE_BAT_2",
+        "SuperMini_MALE_HEADERS",
+        "FRAME_BOLTS_LOWER",
+        "RIM_SPACER_16mm_OPTION",
+        "BATTERY_STRAPS_5mm_ASSUMED",
+        "HUAYPG_BODY_RAISED_OPTION",
+        "BATTERY_FACTORY_LEAD_1",
+        "BATTERY_FACTORY_LEAD_2",
+        "BATTERY_PH2_FEMALE_CONTACT_PLUG",
+        "PH2_INLINE_MATE_ASSUMED",
+        "PH_FOAM_PAD_ASSUMED",
+        "PH_PARK_TIE_ASSUMED",
+        "PCB1_MAIN_GH_PLUG",
+        "PCB1_TM1650_4P_HARNESS",
+        "FRAME_BOLTS_UPPER",
+        "LID_RAISED_16mm_OPTION",
+        "USB_EXTERNAL_CABLE_ASSUMED",
+        "USB_EXTERNAL_PLUG_ASSUMED"
+      ],
+      "actions": [
+        "外USB沿后壁法线插拔，握插头，不扭母座。",
+        "维修先断外USB和电池PH，再开盖。",
+        "先移电池和整只框，再拔主控、接近紫板压片。"
+      ],
+      "fasteners": "无新增螺钉",
+      "gate": "实际护套/插深/握持与力未验；图不授予供电或打印资格。",
+      "mode": "final",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0.6,
+        -0.9,
+        0.45
+      ],
+      "up": [
+        0,
+        0,
+        -1
+      ],
+      "omission": "",
+      "arrows": false,
+      "depends_on": [
+        "16"
+      ],
+      "view_offsets": {},
+      "native_provenance": {
+        "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER": {
+          "native_object": "SHELL_LOWER_WITH_CRADLE_AND_USB_CARRIER",
+          "solid_indices": "all"
+        },
+        "LEFT_CAP": {
+          "native_object": "LEFT_CAP",
+          "solid_indices": "all"
+        },
+        "RIGHT_CAP": {
+          "native_object": "RIGHT_CAP",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_LEFT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_LOCKNUT_RIGHT": {
+          "native_object": "CAP_ADJUST_LOCKNUT_RIGHT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_LEFT": {
+          "native_object": "CAP_ADJUST_SCREW_LEFT",
+          "solid_indices": "all"
+        },
+        "CAP_ADJUST_SCREW_RIGHT": {
+          "native_object": "CAP_ADJUST_SCREW_RIGHT",
+          "solid_indices": "all"
+        },
+        "LEFT_SWITCH_RETAINER": {
+          "native_object": "LEFT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_0_SWITCH": {
+          "native_object": "PCB1_SCREW_0_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_1_SWITCH": {
+          "native_object": "PCB1_SCREW_1_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_2_SWITCH": {
+          "native_object": "PCB1_SCREW_2_SWITCH",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_3_SWITCH": {
+          "native_object": "PCB1_SCREW_3_SWITCH",
+          "solid_indices": "all"
+        },
+        "RIGHT_SWITCH_RETAINER": {
+          "native_object": "RIGHT_SWITCH_RETAINER",
+          "solid_indices": "all"
+        },
+        "DISPLAY_SCREWS_REFERENCE": {
+          "native_object": "DISPLAY_SCREWS_REFERENCE",
+          "solid_indices": "all"
+        },
+        "Digits_VISUAL_ONLY": {
+          "native_object": "Digits_VISUAL_ONLY",
+          "solid_indices": "all"
+        },
+        "Display_Glass_ASSUMED": {
+          "native_object": "Display_Glass_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Display_PCB": {
+          "native_object": "Display_PCB",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_CLIP": {
+          "native_object": "PCB1_DISPLAY_GH_CLIP",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_HEADER": {
+          "native_object": "PCB1_DISPLAY_GH_HEADER",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_PLUG": {
+          "native_object": "PCB1_DISPLAY_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_GH_SADDLE": {
+          "native_object": "PCB1_DISPLAY_GH_SADDLE",
+          "solid_indices": "all"
+        },
+        "PCB1_DISPLAY_TERMINATION": {
+          "native_object": "PCB1_DISPLAY_TERMINATION",
+          "solid_indices": "all"
+        },
+        "Rear_S1_S2_ASSUMED": {
+          "native_object": "Rear_S1_S2_ASSUMED",
+          "solid_indices": "all"
+        },
+        "TM1650_IC_ASSUMED": {
+          "native_object": "TM1650_IC_ASSUMED",
+          "solid_indices": "all"
+        },
+        "Control_PCB_FINISHED_1p6": {
+          "native_object": "Control_PCB_FINISHED_1p6",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_0": {
+          "native_object": "PCB1_MOUNT_SCREW_0",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_1": {
+          "native_object": "PCB1_MOUNT_SCREW_1",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_2": {
+          "native_object": "PCB1_MOUNT_SCREW_2",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_3": {
+          "native_object": "PCB1_MOUNT_SCREW_3",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_4": {
+          "native_object": "PCB1_MOUNT_SCREW_4",
+          "solid_indices": "all"
+        },
+        "PCB1_MOUNT_SCREW_5": {
+          "native_object": "PCB1_MOUNT_SCREW_5",
+          "solid_indices": "all"
+        },
+        "PCB_BZ1": {
+          "native_object": "PCB_BZ1",
+          "solid_indices": "all"
+        },
+        "PCB_D1": {
+          "native_object": "PCB_D1",
+          "solid_indices": "all"
+        },
+        "PCB_J1": {
+          "native_object": "PCB_J1",
+          "solid_indices": "all"
+        },
+        "PCB_J2": {
+          "native_object": "PCB_J2",
+          "solid_indices": "all"
+        },
+        "PCB_J4": {
+          "native_object": "PCB_J4",
+          "solid_indices": "all"
+        },
+        "PCB_R1": {
+          "native_object": "PCB_R1",
+          "solid_indices": "all"
+        },
+        "PCB_R2": {
+          "native_object": "PCB_R2",
+          "solid_indices": "all"
+        },
+        "PCB_R3": {
+          "native_object": "PCB_R3",
+          "solid_indices": "all"
+        },
+        "PCB_SW1": {
+          "native_object": "PCB_SW1",
+          "solid_indices": "all"
+        },
+        "PCB_SW2": {
+          "native_object": "PCB_SW2",
+          "solid_indices": "all"
+        },
+        "BUZZER_PET_LINER": {
+          "native_object": "BUZZER_PET_LINER",
+          "solid_indices": "all"
+        },
+        "BUZZER_RETAINER": {
+          "native_object": "BUZZER_RETAINER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_10_BUZZER": {
+          "native_object": "PCB1_SCREW_10_BUZZER",
+          "solid_indices": "all"
+        },
+        "PCB1_SCREW_11_BUZZER": {
+          "native_object": "PCB1_SCREW_11_BUZZER",
+          "solid_indices": "all"
+        },
+        "PURPLE_BOARD_RAISED_OPTION": {
+          "native_object": "PURPLE_BOARD_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "PURPLE_M1p6x4_SCREWS_ASSUMED": {
+          "native_object": "PURPLE_M1p6x4_SCREWS_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PURPLE_REMOVABLE_CARRIER": {
+          "native_object": "PURPLE_REMOVABLE_CARRIER",
+          "solid_indices": "all"
+        },
+        "PURPLE_RETAINING_TABS": {
+          "native_object": "PURPLE_RETAINING_TABS",
+          "solid_indices": "all"
+        },
+        "PURPLE_REAR_M2x6_REFERENCE": {
+          "native_object": "PURPLE_REAR_M2x6_REFERENCE",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_FOAM_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_FOAM_ASSUMED",
+          "solid_indices": "all"
+        },
+        "MODULE_WIRE_RELIEF_STRAP_ASSUMED": {
+          "native_object": "MODULE_WIRE_RELIEF_STRAP_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_1": {
+          "native_object": "PH_TO_PURPLE_BAT_1",
+          "solid_indices": "all"
+        },
+        "PH_TO_PURPLE_BAT_2": {
+          "native_object": "PH_TO_PURPLE_BAT_2",
+          "solid_indices": "all"
+        },
+        "SuperMini_MALE_HEADERS": {
+          "native_object": "SuperMini_MALE_HEADERS",
+          "solid_indices": "all"
+        },
+        "FRAME_BOLTS_LOWER": {
+          "native_object": "FRAME_M2x6_REFERENCE",
+          "solid_indices": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        "RIM_SPACER_16mm_OPTION": {
+          "native_object": "RIM_SPACER_16mm_OPTION",
+          "solid_indices": "all"
+        },
+        "BATTERY_STRAPS_5mm_ASSUMED": {
+          "native_object": "BATTERY_STRAPS_5mm_ASSUMED",
+          "solid_indices": "all"
+        },
+        "HUAYPG_BODY_RAISED_OPTION": {
+          "native_object": "HUAYPG_BODY_RAISED_OPTION",
+          "solid_indices": "all"
+        },
+        "BATTERY_FACTORY_LEAD_1": {
+          "native_object": "BATTERY_FACTORY_LEAD_1",
+          "solid_indices": "all"
+        },
+        "BATTERY_FACTORY_LEAD_2": {
+          "native_object": "BATTERY_FACTORY_LEAD_2",
+          "solid_indices": "all"
+        },
+        "BATTERY_PH2_FEMALE_CONTACT_PLUG": {
+          "native_object": "BATTERY_PH2_FEMALE_CONTACT_PLUG",
+          "solid_indices": "all"
+        },
+        "PH2_INLINE_MATE_ASSUMED": {
+          "native_object": "PH2_INLINE_MATE_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_FOAM_PAD_ASSUMED": {
+          "native_object": "PH_FOAM_PAD_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PH_PARK_TIE_ASSUMED": {
+          "native_object": "PH_PARK_TIE_ASSUMED",
+          "solid_indices": "all"
+        },
+        "PCB1_MAIN_GH_PLUG": {
+          "native_object": "PCB1_MAIN_GH_PLUG",
+          "solid_indices": "all"
+        },
+        "PCB1_TM1650_4P_HARNESS": {
+          "native_object": "PCB1_TM1650_4P_HARNESS",
+          "solid_indices": "all"
+        },
+        "FRAME_BOLTS_UPPER": {
+          "native_object": "FRAME_M2x6_REFERENCE",
+          "solid_indices": [
+            1,
+            3,
+            5,
+            7
+          ]
+        },
+        "LID_RAISED_16mm_OPTION": {
+          "native_object": "LID_RAISED_16mm_OPTION",
+          "solid_indices": "all"
+        },
+        "USB_EXTERNAL_CABLE_ASSUMED": {
+          "native_object": "USB_EXTERNAL_CABLE_ASSUMED",
+          "solid_indices": "all"
+        },
+        "USB_EXTERNAL_PLUG_ASSUMED": {
+          "native_object": "USB_EXTERNAL_PLUG_ASSUMED",
+          "solid_indices": "all"
+        }
+      },
+      "installation_image": "steps/17.png",
+      "video_background": "video/17.png",
+      "installation_sha256": "fefffe9409acda461d26052907c5434c0f088129330e0f5339090ad0e23f5bd3",
+      "video_sha256": "c9cdad534d58fed0fc378801524fb6a7723c78d52077c3fc638e00aa3e3b1ed9",
+      "duration_seconds_suggestion": 7
+    }
+  ],
+  "overview_sha256": "a3f9a534bc1fefeac3352d1d438e08385ea6f7ce8ed53a1da4959834ef538e10"
+}

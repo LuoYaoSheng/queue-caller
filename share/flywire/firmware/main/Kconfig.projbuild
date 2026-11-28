@@ -1,0 +1,8 @@
+menu "QueueCaller hardware"
+config QCALL_ACTIVE_BUZZER
+    bool "Enable GPIO10 active-buzzer control"
+    default y
+    help
+        GPIO10 drives a high-active external switch. The buzzer is fed by
+        its rated supply through the switch.
+endmenu
