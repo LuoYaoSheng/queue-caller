@@ -63,8 +63,8 @@
     },
     {
       "file": "README.md",
-      "sha256": "0b4c185218c6d26a85f46a987f85d278b43a51f13eb988d9a01d8610e2a96f00",
-      "bytes": 3573
+      "sha256": "37dd054650868c4482b21d1a616d8445878bf7b64d9a031be7d837151ba18072",
+      "bytes": 3843
     },
     {
       "file": "THIRD_PARTY_NOTICES.md",
@@ -808,8 +808,8 @@
     },
     {
       "file": "docs/V1_FIRST_BUILD.md",
-      "sha256": "1ffab6f4efecdf69ee8dddf5785188939e3b7b3942a373a6b2d2a34231d52fa7",
-      "bytes": 1888
+      "sha256": "77ae5bb7e745c56d55958917506c3d08c0736a551a3be16b17c39955ef15df13",
+      "bytes": 2046
     },
     {
       "file": "firmware/ble-status-poc/CMakeLists.txt",
@@ -1013,5 +1013,9 @@
   "repositories": {
     "github": "https://github.com/LuoYaoSheng/queue-caller",
     "gitee": "https://gitee.com/luoyaosheng/queue-caller-open"
+  },
+  "public_video": {
+    "bilibili": "https://www.bilibili.com/video/BV1mb1NzoE7d/",
+    "website": "https://i2kai.com/videos/queuecaller-v1-first-build/"
   }
 }

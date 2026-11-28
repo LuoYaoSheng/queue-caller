@@ -2,7 +2,7 @@
 
 An ESP32-C3 DIY queue caller with a TM1650 four-digit display, two buttons, an RGB LED and a 3D-printed enclosure.
 
-[GitHub](https://github.com/LuoYaoSheng/queue-caller) · [Gitee公开版](https://gitee.com/luoyaosheng/queue-caller-open)
+[GitHub](https://github.com/LuoYaoSheng/queue-caller) · [Gitee公开版](https://gitee.com/luoyaosheng/queue-caller-open) · [官网项目页](https://i2kai.com/showcase/queue-caller/) · [B站制作视频](https://www.bilibili.com/video/BV1mb1NzoE7d/)
 
 QueueCaller离线基础版开源，商用系统独立私有。本仓包含原创代码、硬件设计和可编辑3D/CAD源；GitHub和Gitee同步同一份经过筛选的公开源码。The offline/basic project is open source. Commercial systems and customer assets are separate and are not included.
 
@@ -30,7 +30,7 @@ The basic prototype shows a number, advances with the right button, undoes with 
 
 ## V1 first build
 
-[Actual wiring and results](docs/V1_FIRST_BUILD.md). This is one prototype across several sessions. The final green LED stayed off and the buzzer was weak. It is assembled, but has not passed a full electrical acceptance test. The documentary and raw footage are not bundled in the source repository; no public video link is asserted yet.
+[Actual wiring and results](docs/V1_FIRST_BUILD.md). This is one prototype across several sessions. The final green LED stayed off and the buzzer was weak. It is assembled, but has not passed a full electrical acceptance test. The documentary and raw footage are not bundled in the source repository. Watch the complete V1 build on [Bilibili](https://www.bilibili.com/video/BV1mb1NzoE7d/) or visit the [website video page](https://i2kai.com/videos/queuecaller-v1-first-build/).
 
 ## Licensing
 
