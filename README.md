@@ -2,6 +2,8 @@
 
 An ESP32-C3 DIY queue caller with a TM1650 four-digit display, two buttons, an RGB LED and a 3D-printed enclosure.
 
+[GitHub](https://github.com/LuoYaoSheng/queue-caller) · [Gitee公开版](https://gitee.com/luoyaosheng/queue-caller-open)
+
 QueueCaller离线基础版开源，商用系统独立私有。本仓包含原创代码、硬件设计和可编辑3D/CAD源；GitHub和Gitee同步同一份经过筛选的公开源码。The offline/basic project is open source. Commercial systems and customer assets are separate and are not included.
 
 | Version | Native sources / 3D design | Current status |
@@ -11,6 +13,14 @@ QueueCaller离线基础版开源，商用系统独立私有。本仓包含原创
 | [V3 — 新版PCB集成3D](cad/V3_pcb/README.md) | Current PCB integration / FreeCAD + KiCad sources | PROVISIONAL; physical function/current/temperature/closure NOT_RUN |
 
 V3 is the newest PCB design line; V2 remains the newer hand-wired enclosure line. 每个大版本只有一个当前原生CAD，见各目录及[SOURCE_MANIFEST](SOURCE_MANIFEST.json)。安装图由对应CAD生成；爆炸位置不证明真实装入路径。No software or CAD result here is a claim of complete electrical, mechanical or manufacturing validation.
+
+## Native 3D previews / 新版3D预览
+
+| V1 · 本片旧凸起飞线版 | V2 · 新版平直飞线3D | V3 · 新版PCB集成3D |
+| --- | --- | --- |
+| ![V1](cad/V1_flywire/assembly/steps/13.png) | ![V2 newer hand-wired enclosure](cad/V2_flywire/assembly/steps/16.png) | ![V3 latest PCB-integrated design](cad/V3_pcb/assembly/steps/17.png) |
+
+These images derive from the matching native CAD sources. All test/fit limitations remain version-specific.
 
 ## Firmware
 

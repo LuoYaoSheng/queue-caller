@@ -63,8 +63,8 @@
     },
     {
       "file": "README.md",
-      "sha256": "fc38c637d16f51220e4cd5c332db7889a6265faf2110f39539747547ab64f0eb",
-      "bytes": 2997
+      "sha256": "0b4c185218c6d26a85f46a987f85d278b43a51f13eb988d9a01d8610e2a96f00",
+      "bytes": 3573
     },
     {
       "file": "THIRD_PARTY_NOTICES.md",
@@ -1009,5 +1009,9 @@
   ],
   "excluded": "commercial/customer roots, raw/media/generated covers, private evidence and supplier photos/datasheets",
   "source_staging_only": true,
-  "upstream_license_notice": "THIRD_PARTY_NOTICES.md"
+  "upstream_license_notice": "THIRD_PARTY_NOTICES.md",
+  "repositories": {
+    "github": "https://github.com/LuoYaoSheng/queue-caller",
+    "gitee": "https://gitee.com/luoyaosheng/queue-caller-open"
+  }
 }
